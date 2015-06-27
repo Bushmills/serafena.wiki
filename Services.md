@@ -4,6 +4,7 @@
 * [[update]]    asks host(s) to update installed service handlers from pool
 * [[services]]  show list of service handlers on host
 * [[service]]   manipulate service handler on host
+* [[variable]]  interface to data storage
 * [[provider]]  obtain information who provides a specified service
 * [[delegate]]  forward service request to a provider
 * [[servicebroker]]  inventory of services on hosts, is queried by "provider" service 
