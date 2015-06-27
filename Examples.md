@@ -40,6 +40,10 @@ output produced by the above command:
     radxa: Sa 27. Jun 18:25:44 CEST 2015
     raspberry: Sa 27. Jun 18:25:44 CEST 2015
 
+as I have aliased the command "signal all x" to "sax", the above command can also be written as
+
+    sax date
+
 expansion and substitution:
 
     signal all x 'for i in {0..2}; do printf " <%s %d>" "$HOSTNAME" "$i"; done; printf "\n"'
