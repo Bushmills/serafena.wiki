@@ -93,3 +93,20 @@ same as multi lined output:
     raspberry:  <raspberry 0>
     raspberry:  <raspberry 1>
     raspberry:  <raspberry 2>
+
+data storage: list all variables on host:
+
+    signal host variable
+
+data storage: query variable foo, returning contents
+
+    signal host variable foo
+
+data storage: assign value to variable:
+
+    signal host variable foo = value
+
+data storage: unset/erase variable:
+
+    signal host variable =
+
