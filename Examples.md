@@ -27,7 +27,7 @@ ask service broker on host to completely reinitialise the inventory of hosts and
 
     signal host servicebroker inventory
 
-check (visually) whether clocks on participating clock are in synchronization:
+check (visually) whether clocks on participating hosts are in synchronisation:
 
     signal all x date
 
