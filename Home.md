@@ -1,6 +1,7 @@
 serafena - SErvice Request Architecture For Easy Network Administration.
 
-Combining features of parallel host administration utilites, like ansible or puppet, with network port multiplexers, adding a layer management of provided services. Its goal is signalling remote execution to participating hosts, of services which are either locally provided, pulled from a service pool, or sent along with the service request. 
+Combining features of parallel host administration utilites, like ansible or puppet, with network port multiplexers, adding a layer management of provided services. Its goal is signalling remote execution to participating hosts, of services which are either locally provided, pulled from a service pool, or sent along with the service request.
+
 Currently, all parts - except the few dependencies - are scripted. It is intended to keep it this way, to allow easy extending and customising. 
 
 * [[List of Services]]
