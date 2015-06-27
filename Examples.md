@@ -2,6 +2,10 @@ ask all participating hosts to update their services from pool to the current/mo
 
     signal all update
 
+I have aliased "signal all" to "sa", therefore this could have been written as:
+
+    sa update
+
 ask for a list of services host is able to respond to:
 
     signal host services
