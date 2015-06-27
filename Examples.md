@@ -34,5 +34,13 @@ output produced by the above command:
     radxa: Sa 27. Jun 18:25:44 CEST 2015
     raspberry: Sa 27. Jun 18:25:44 CEST 2015
 
+expansion and substitution:
 
+    signal all x 'for i in {0..2}; do echo -n " <$HOSTNAME $i>"; done; echo'
 
+    banana:  <banana 0> <banana 1> <banana 2>
+    buffalo:  <buffalo 0> <buffalo 1> <buffalo 2>
+    odroid:  <odroid 0> <odroid 1> <odroid 2>
+    radxa:  <radxa 0> <radxa 1> <radxa 2>
+    cubie:  <cubie 0> <cubie 1> <cubie 2>
+    raspberry:  <raspberry 0> <raspberry 1> <raspberry 2>
