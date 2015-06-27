@@ -20,7 +20,8 @@ query service broker for a list of hosts able to respond to service backup:
 
 figure out which hosts are service brokers:
 
-    signal all services servicebroker    # services provider and delegate help hiding the need to know
+    # services provider and delegate help hiding the need to know
+    signal all services servicebroker
 
 ask service broker on host to completely reinitialise the inventory of hosts and services:
 
