@@ -36,11 +36,11 @@ output produced by the above command:
 
 expansion and substitution:
 
-    signal all x 'for i in {0..2}; do echo -n " <$HOSTNAME $i>"; done; echo'
+    signal all x 'for i in {0..2}; do printf " <%s %d>" "$HOSTNAME" "$i"; done; printf "\n"'
 
-    banana:  <banana 0> <banana 1> <banana 2>
-    buffalo:  <buffalo 0> <buffalo 1> <buffalo 2>
     odroid:  <odroid 0> <odroid 1> <odroid 2>
+    buffalo:  <buffalo 0> <buffalo 1> <buffalo 2>
+    banana:  <banana 0> <banana 1> <banana 2>
     radxa:  <radxa 0> <radxa 1> <radxa 2>
     cubie:  <cubie 0> <cubie 1> <cubie 2>
     raspberry:  <raspberry 0> <raspberry 1> <raspberry 2>
