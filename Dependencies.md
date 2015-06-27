@@ -1,3 +1,4 @@
+core functionality is built around these programs:
 * [[bash]]
 * [[xinetd]]
 * [[netcat]]
