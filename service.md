@@ -1,3 +1,3 @@
-service name
-service name 0
-service name 1
+* service name
+* service name 0
+* service name 1
