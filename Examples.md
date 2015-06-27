@@ -26,6 +26,7 @@ check (visually) whether clocks on participating clock are in synchronization:
 
     signal all x date
 output produced by the above command:
+
     banana: Sa 27. Jun 18:25:44 CEST 2015
     odroid: Sa 27. Jun 18:25:44 CEST 2015
     buffalo: Sat Jun 27 18:25:44 CEST 2015
