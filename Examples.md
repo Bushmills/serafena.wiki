@@ -110,3 +110,8 @@ data storage: unset/erase variable foo:
 
     signal host variable foo =
 
+
+install and enable new service foo from pool on all hosts:
+
+    signal all install foo        # install service
+    signal all service foo 1      # enable service
