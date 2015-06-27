@@ -6,7 +6,7 @@ ask for a list of services <host> is able to respond to:
 
     signal <host> services
 
-query whether <host> is able to respond to <service>:
+query whether "<host>" is able to respond to <service>:
 
     signal <host> services <service>
 
