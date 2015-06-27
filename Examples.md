@@ -2,29 +2,34 @@ ask all participating hosts to update their services from pool to the current/mo
 
     signal all update
 
-ask for a list of services <host> is able to respond to:
+ask for a list of services host is able to respond to:
 
-    signal <host> services
+    signal host services
 
-query whether "<host>" is able to respond to <service>:
+query whether host is able to respond to service backup:
 
-    signal <host> services <service>
+    signal host services backup
 
-broadcast query to all hosts who can respond to <service>
+broadcast query to all hosts who can respond to service backup
 
-    signal all services <service>
+    signal all services backup
 
-query service broker for a list of hosts able to respond to a service:
+query service broker for a list of hosts able to respond to service backup:
 
-    signal localhost provider <service>
+    signal localhost provider backup
 
-ask service broker to completely reinitialise the inventory of hosts and services:
+figure out which hosts are service brokers:
 
-    signal <host> servicebroker inventory
+    signal all services servicebroker    # services provider and delegate help hiding the need to know
+
+ask service broker on host to completely reinitialise the inventory of hosts and services:
+
+    signal host servicebroker inventory
 
 check (visually) whether clocks on participating clock are in synchronization:
 
     signal all x date
+
 output produced by the above command:
 
     banana: Sa 27. Jun 18:25:44 CEST 2015
@@ -44,3 +49,26 @@ expansion and substitution:
     radxa:  <radxa 0> <radxa 1> <radxa 2>
     cubie:  <cubie 0> <cubie 1> <cubie 2>
     raspberry:  <raspberry 0> <raspberry 1> <raspberry 2>
+
+same as multi lined output:
+
+    signal all x 'for i in {0..2}; do printf " <%s %d>\n" "$HOSTNAME" "$i"; done'
+
+    odroid:  <odroid 0>
+    odroid:  <odroid 1>
+    odroid:  <odroid 2>
+    buffalo:  <buffalo 0>
+    buffalo:  <buffalo 1>
+    buffalo:  <buffalo 2>
+    banana:  <banana 0>
+    banana:  <banana 1>
+    banana:  <banana 2>
+    cubie:  <cubie 0>
+    cubie:  <cubie 1>
+    cubie:  <cubie 2>
+    radxa:  <radxa 0>
+    radxa:  <radxa 1>
+    radxa:  <radxa 2>
+    raspberry:  <raspberry 0>
+    raspberry:  <raspberry 1>
+    raspberry:  <raspberry 2>
