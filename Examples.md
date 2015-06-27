@@ -6,6 +6,22 @@ ask for a list of services host is able to respond to:
 
     signal host services
 
+which may show output like:
+    an  1435158636 cat            odroid     show service handler
+    an  1435158690 service        odroid     disable or enable service
+    an  1435184204 status         odroid     collect and print machine statistics
+    an  1435196008 switched       odroid     power strip socket state has changed.
+    an  1435259875 uninstall      odroid     remove installed service
+    an  1435305025 update         odroid     update local service handlers from pool.
+    an  1435309153 x              odroid     execution service
+    an  1435414399 services       odroid     list services handled by signal handler
+    an  1435416621 install        odroid     install new service from pool
+    an  1435416914 servicebroker  odroid     know which host offers which service.
+    aus 1435309068 periodic       odroid     maintain list of periodic service requests
+
+second row shows time stamp of service handler, used for determining whether updates are available.
+
+
 query whether host is able to respond to service backup:
 
     signal host services backup
