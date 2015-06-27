@@ -106,7 +106,7 @@ data storage: assign value to variable:
 
     signal host variable foo = value
 
-data storage: unset/erase variable:
+data storage: unset/erase variable foo:
 
-    signal host variable =
+    signal host variable foo =
 
