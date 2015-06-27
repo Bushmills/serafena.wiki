@@ -7,6 +7,7 @@ ask for a list of services host is able to respond to:
     signal host services
 
 which may show output like:
+
     an  1435158636 cat            odroid     show service handler
     an  1435158690 service        odroid     disable or enable service
     an  1435184204 status         odroid     collect and print machine statistics
