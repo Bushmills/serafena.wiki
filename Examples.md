@@ -8,7 +8,6 @@ ask for a list of services host is able to respond to:
 
 which may show output like:
 
-    an  1435158636 cat            odroid     show service handler
     an  1435158690 service        odroid     disable or enable service
     an  1435184204 status         odroid     collect and print machine statistics
     an  1435196008 switched       odroid     power strip socket state has changed.
