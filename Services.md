@@ -1,4 +1,4 @@
-* [[install]]
+* [[install]]   add a new service from pool to host
 * [[uninstall]]
 * [[pool]]
 * [[update]]
