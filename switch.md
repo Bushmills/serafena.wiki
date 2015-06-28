@@ -1,1 +1,3 @@
-power brokers delegate requests related to programmable power strips to owners - to those machines are the power strips actually connected, or those owner know how to address specific power strips (in case of power strips connected to WLAN or Ethernet, rather than USB or IR controlled devices). Power brokers may be, but don't have to be identical to power strip owners. To any power broker, requests related to any power strip, can be sent to.
+power brokers delegate requests related to programmable power strips to owners - to those machines are the power strips actually connected, or those owner know how to address specific power strips (in case of power strips connected to WLAN or Ethernet, rather than USB or IR controlled devices).
+
+Power brokers may be, but don't have to be identical to power strip owners. To any power broker, requests related to any power strip, can be sent to.
