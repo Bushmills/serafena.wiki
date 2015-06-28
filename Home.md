@@ -10,5 +10,5 @@ Currently, all parts - except the few dependencies - are scripted. It is intende
 * [[Performance]]
 * [[Applications]]
 
-Current development environment: 4 of the 6 participating devices on display:
+Current development environment: 4 of the 6 participating devices on display: [an Odroid U3](http://www.hardkernel.com/main/products/prdt_info.php?g_code=G138745696275), a [Radxa Rock Pro](http://store.radxa.com/products/radxa-rock-pro), a [Cubieboard 1](http://docs.cubieboard.org/products/start) and a [Banana Pi](http://www.bananapi.org/p/product.html)
 ![4 of the 6 devices used for initial development](http://scarydevilmonastery.net/computer-annotated.jpg)
