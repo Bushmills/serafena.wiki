@@ -11,3 +11,5 @@ Names can be used instead of "host", possible in the form of @group, to signal s
 Resulting command could then look like:
 
     signal @webservers status
+
+As storage back-end, [[variable]] service may be ideal.
