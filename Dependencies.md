@@ -9,7 +9,7 @@ some services require additional but common tools:
 * [[sed]]
 * [[awk]]
 
-Participating hosts are now all running under Linux. There are now 6 hosts, operating under these Linux distributins:
+Participating hosts are now all running under Linux. There are now 6 hosts, operating under these Linux distributions:
 * Debian
 * Cubian
 * Bananian
