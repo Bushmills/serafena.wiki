@@ -47,6 +47,16 @@ ask service broker on host to completely reinitialise the inventory of hosts and
 
     signal host servicebroker inventory
 
+transparently query a service broker:
+
+    signal localhost provider switched switch pool
+
+(this asks an available service broker - through the local "provider" service request - to return lists of hosts answering to service requests  switched, switch, pool. The resulting output look like this:
+
+    odroid
+    buffalo cubie
+    buffalo
+
 check (visually) whether clocks on participating hosts are in synchronisation:
 
     signal all x date
