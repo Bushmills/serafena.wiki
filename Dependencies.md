@@ -17,4 +17,4 @@ Participating hosts are now all running under Linux. There are now 6 hosts, oper
 * OpenWRT (Barrier Breaker)
 * Ubuntu
 
-As Android comes with inetd (at least, CyanogenMod does), and bash is readily available for many devics, Android based gadgets ought to be able to participate too.
+As Android comes with inetd (at least, CyanogenMod does), and bash is readily available for many devices, Android based gadgets ought to be able to participate too.
