@@ -1,6 +1,6 @@
 Copy a service handler from pool to host:
 
-    signal host install service
+    signal host install name
 
 planned, but not implemented yet, is the form:
 
