@@ -2,6 +2,7 @@
 * variable name
 * variable name =
 * variable name = value
+* variable name = value1 value2 value3 ...
 
 Variables are stored in a file, which is sourced by the [[dispatch]] script. Therefore, variables can supersede some which affect operation. 
 
