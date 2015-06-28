@@ -1,8 +1,7 @@
 core functionality is built around these programs:
 * [bash](https://www.gnu.org/software/bash/)
 * [xinetd](https://github.com/xinetd-org/xinetd)
-* [netcat](http://netcat.sourceforge.net/)
-
+* [netcat](http://sourceforge.net/projects/netcat/)
 some services require additional but common tools:
 * [[touch]]
 * [[grep]]
