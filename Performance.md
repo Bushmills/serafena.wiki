@@ -10,7 +10,7 @@ As there's no authentication, getting requests sent across the net, and replies 
     user    0m0.075s
     sys     0m0.185s
 
-ask localhost to query a servicebroker 21 times for a list of hosts which reply to update request:
+ask localhost to query 21 times a service broker for a list of hosts answering update requests:
 
     time for i in {0..20}; do signal localhost provider update; done
     real    0m1.153s
