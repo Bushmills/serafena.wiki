@@ -1,6 +1,6 @@
 Copy a service handler from pool to host:
 
-    signal host [[install]] service
+    signal host install service
 
 planned, but not implemented yet, is the form:
 
@@ -8,7 +8,7 @@ planned, but not implemented yet, is the form:
 
 A newly installed service is still inactive ([[state]] is off), and needs to be enabled before it responds:
 
-    signal host [[service]] name 1
+    signal host service name 1
 
 The execute permission of the file is used to determine state.
 
