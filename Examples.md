@@ -1,4 +1,4 @@
-ask all participating hosts to update their services from pool to the current/most recent version:
+ask all participating hosts to update their services from [[pool]] to the current/most recent version:
 
     signal all update
 
@@ -6,7 +6,7 @@ I have aliased "signal all" to "sa", therefore this could have been written as:
 
     sa update
 
-ask for a list of services host is able to respond to:
+ask for a list of [[services]] host is able to respond to:
 
     signal host services
 
@@ -23,7 +23,7 @@ which may show output like:
     an  1435416914 servicebroker  odroid     know which host offers which service.
     aus 1435309068 periodic       odroid     maintain list of periodic service requests
 
-second row shows time stamp of service handler, used for determining whether updates are available.
+second row shows time stamp of service handler, used for determining whether [[update]]s are available.
 
 
 query whether host is able to respond to service backup:
@@ -38,9 +38,8 @@ query service broker for a list of hosts able to respond to service backup:
 
     signal localhost provider backup
 
-figure out which hosts are service brokers:
+figure out which hosts are service brokers (services [[provider]] and [[delegate]] help hiding the need to know):
 
-    # services provider and delegate help hiding the need to know
     signal all services servicebroker
 
 ask service broker on host to completely reinitialise the inventory of hosts and services:
@@ -57,9 +56,12 @@ transparently query a service broker:
     buffalo cubie
     buffalo
 
+serafena will figure out by itself which hosts act as service brokers.
+
 check (visually) whether clocks on participating hosts are in synchronisation:
 
-    signal all x date
+    signal all x date     # this may possibly change to:
+    signal @all x date    # read about reason of change in service group
 
 output produced by the above command:
 
@@ -108,24 +110,24 @@ same as multi lined output:
     raspberry:  <raspberry 1>
     raspberry:  <raspberry 2>
 
-data storage: list all variables on host:
+data storage: list all [[variable]]s on host:
 
     signal host variable
 
-data storage: query variable foo, returning contents
+data storage: query [[variable]] foo, returning contents
 
     signal host variable foo
 
-data storage: assign value to variable:
+data storage: assign value to [[variable]]:
 
     signal host variable foo = value
 
-data storage: unset/erase variable foo:
+data storage: unset/erase [[variable]] foo:
 
     signal host variable foo =
 
 
-install and enable new service foo from pool on all hosts:
+[[install]] and enable new [[service]] foo from [[pool]] on all hosts:
 
     signal all install foo        # install service
     signal all service foo 1      # enable service
