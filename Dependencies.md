@@ -1,5 +1,5 @@
 core functionality is built around these programs:
-* [[bash]]
+* [bash](https://www.gnu.org/software/bash/)
 * [xinetd](https://github.com/xinetd-org/xinetd)
 * [[netcat]]
 
