@@ -4,7 +4,7 @@ core functionality is built around these programs:
 * [[netcat]]
 
 some services require additional but common tools:
-* [[awk]]
+* [[touch]]
 * [[grep]]
 * [[sed]]
-* [[touch]]
+* [[awk]]
