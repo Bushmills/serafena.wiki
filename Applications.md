@@ -1,3 +1,5 @@
+Or rather, Applications and History
+
 Now what's this good for? What can you do with it?  
 I honestly have no idea. Maybe it helps to tell what I'm using it for:   
    There were initially 2 things I needed a solution for: my programmable power strips, 
