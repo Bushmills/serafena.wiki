@@ -7,4 +7,6 @@ Currently, all parts - except the few dependencies - are scripted. It is intende
 * [[List of Services]]
 * [[Examples]]
 * [[Dependencies]]
+
+Current development environment: 4 of the 6 participating devices on display:
 ![4 of the 6 devices used for initial development](http://scarydevilmonastery.net/computer-annotated.jpg)
