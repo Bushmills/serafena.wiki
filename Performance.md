@@ -16,3 +16,10 @@ ask localhost to query 21 times a service broker for a list of hosts answering u
     real    0m1.153s
     user    0m0.025s
     sys     0m0.080s
+
+    time signal all x date
+    real    0m0.228s
+    user    0m0.030s
+    sys     0m0.140s
+
+Consider that lap time can only be taken after the last - slowest - host has replied. Which is presumably the 700 MHz clock ARMv6 based Raspberry - though other systems have their cpufreq governors scale speed, and idle at commonly very low clocks. 
