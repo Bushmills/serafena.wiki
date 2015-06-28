@@ -8,7 +8,7 @@
 * [[provider]]  obtain information who provides a specified service
 * [[delegate]]  forward service request to a provider
 * [[servicebroker]]  inventory of services on hosts, is queried by "provider" service 
-* [[group]]     manage names host groups
+* [[group]]     manage named host groups
 * [[x]]         pass command line to host for execution
 
 * [[periodic]]  manage execution schedules
