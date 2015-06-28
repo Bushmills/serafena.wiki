@@ -8,3 +8,13 @@ some services require additional but common tools:
 * [[grep]]
 * [[sed]]
 * [[awk]]
+
+Participating hosts are now all running under Linux. There are now 6 hosts, operating under these Linux distributins:
+* Debian
+* Cubian
+* Bananian
+* Raspbian
+* OpenWRT (Barrier Breaker)
+* Ubuntu
+
+As Android comes with inetd (at least, CyanogenMod does), and bash is readily available for many devics, Android based gadgets ought to be able to participate too.
