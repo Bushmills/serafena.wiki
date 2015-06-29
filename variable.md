@@ -1,8 +1,8 @@
-* variable
-* variable name
-* variable name =
-* variable name = value
-* variable name = value1 value2 value3 ...
+> signal _host_ **[[variable]]**  
+> signal _host_ **[[variable]]** _name_  
+> signal _host_ **[[variable]]** _name_ **=**  
+> signal _host_ **[[variable]]** _name_ **=** _value_  
+> signal _host_ **[[variable]]** _name_ **=** _value1 value2 value3 ..._  
 
 Variables are stored in a file, which is sourced by the [[dispatch]] script. Therefore, variables can supersede some which affect operation. 
 
