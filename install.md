@@ -4,11 +4,15 @@ Copy a service handler from pool to host:
 
 planned, but not implemented yet, is the form:
 
-    signal host install service1 service2 service3 ...
+> signal _host_ **install** _service1 service2 service3 ..._
 
 A newly installed service is still inactive ([[state]] is off), and needs to be enabled before it responds:
 
-    signal host service name 1
+> signal _host_ **service** _name 1_
+
+To disable a service, use
+
+> signal _host_ **service** _name 0_
 
 The execute permission of the file is used to determine state.
 
