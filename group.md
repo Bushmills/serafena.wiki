@@ -14,3 +14,11 @@ Resulting command could then look like:
 > signal _@group_ _service_ _args_
 
 As storage back-end, [[variable]] service may be ideal.
+
+The thought came up to introduce an additional way to specify a group:
+
+> signal _:group_ _service_ _args_
+
+could change how _service_ is sent to group members:  
+Iteratively, but stopping once a group member has accepted the request (instead pointcasting request to all group members).  
+One would use this when a service should be executed once only, while some hosts of that group may fail to do so.
