@@ -8,11 +8,11 @@ planned, but not implemented yet, is the form:
 
 A newly installed [[service]] is still inactive ([[state]] is off), and needs to be enabled before it responds:
 
-> signal _host_ [[**service**]] _service 1_
+> signal _host_ **[[service]]** _service 1_
 
 To disable a service, use
 
-> signal _host_ [[**service**]] _service 0_
+> signal _host_ **[[service]]** _service 0_
 
 The execute permission of the file is used to determine state.
 
