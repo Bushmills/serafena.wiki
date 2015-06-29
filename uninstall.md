@@ -1,1 +1,1 @@
-    signal host uninstall _service_
+> signal host uninstall _service_
