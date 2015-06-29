@@ -7,10 +7,10 @@ planned, only partly implemented yet:
 
 Manage named host groups, such as "all", "lan" or "webservers".
 
-Names can be used instead of "host", possible in the form of @group, to signal service requests to a subset of all hosts. 
+Names can be used instead of "host", possible in the form of _@group_, to signal service requests to a subset of all hosts. 
 
 Resulting command could then look like:
 
-    signal @webservers status
+> signal _@webservers_ _service_
 
 As storage back-end, [[variable]] service may be ideal.
