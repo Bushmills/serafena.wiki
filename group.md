@@ -1,10 +1,10 @@
-planned, not implemented yet:
+planned, only partly implemented yet:
 
-    signal host group
-    signal host group name
-    signal host group name host1 host2 host3 ...
+> signal _host_ **[[group]]**  
+> signal _host_ **[[group]]** _name_  
+> signal _host_ **[[group]]** _name host1 host2 host3 ..._
 
-Meant to manage named host groups, such as "all", "lan" or "webservers".
+Manage named host groups, such as "all", "lan" or "webservers".
 
 Names can be used instead of "host", possible in the form of @group, to signal service requests to a subset of all hosts. 
 
