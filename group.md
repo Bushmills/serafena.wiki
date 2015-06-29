@@ -11,6 +11,6 @@ Names can be used instead of "host", possible in the form of _@group_, to signal
 
 Resulting command could then look like:
 
-> signal _@webservers_ _service_
+> signal _@group_ _service_
 
 As storage back-end, [[variable]] service may be ideal.
