@@ -1,4 +1,4 @@
-signal _host_ **[[pool]]**
+signal _host_ **[[pool]]**  
 signal _host_ **[[pool]]** _service_
 
 list [[services]] available from [[pool]] (for [[install]]ation or [[update]]), or transfer a [[service]], as file in reply to the request. Unless redirected to a file, it would be sent to standard output.
