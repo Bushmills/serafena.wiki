@@ -12,7 +12,7 @@ A newly installed [[service]] is still inactive ([[state]] is off), and needs to
 
 To disable a service, use
 
-> signal _host_ **[[service]]** _service 0_
+> signal _host_ [[service]] _service 0_
 
 The execute permission of the file is used to determine state.
 
