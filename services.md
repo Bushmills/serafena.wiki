@@ -1,2 +1,2 @@
-* signal host services
-* signal host services name
+> signal _host_ **[[services]]**  
+> signal _host_ **[[services]]** _name_
