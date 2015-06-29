@@ -1,0 +1,1 @@
+[[dispatch]] is the name of the script which contains the actual server, dealing with a service request by executing the corresponding service handler. It also provides functions common to all service handlers, and deals with errors and logging.
