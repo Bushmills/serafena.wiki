@@ -1,7 +1,9 @@
 > signal _host_ **[[update]]**  
-> signal **all** **[[update]]**  
+> signal **all** **[[update]]**
+
 this may possibly change to:  
-> signal **@all** **[[update]]**  
+> signal **@all** **[[update]]**
+
 because this is thought of becoming the general form of addressing groups:  
 > signal _@group_ **[[update]]**  
 
