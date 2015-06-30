@@ -5,6 +5,7 @@ As there's no authentication, getting requests sent across the net, and replies 
     user    0m0.040s
     sys     0m0.200s
 
+Given times for updates are still based on old service. New service knows time of last update, and can focus on those services changed since that time, which speeds up update considerably.
     time signal all update
     real    0m2.032s
     user    0m0.075s
@@ -16,6 +17,7 @@ ask localhost to query 21 times a service broker for a list of hosts answering u
     real    0m1.153s
     user    0m0.025s
     sys     0m0.080s
+
 
     time signal all x date
     real    0m0.228s
