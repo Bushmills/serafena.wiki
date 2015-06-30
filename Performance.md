@@ -1,4 +1,4 @@
-As there's no authentication, getting requests sent across the net, and replies returned doesn't take a lot of time. A few examples, commands and times measured shown, but actual output removed - as that can be thousands of lines - follow:
+As there's no authentication, getting requests sent across the net, and replies returned doesn't take a lot of time. A few examples, commands and times measured shown, but actual output removed:  
 
     time signal all x 'echo {0..1000}'
     real    0m0.299s
