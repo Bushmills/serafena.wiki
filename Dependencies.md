@@ -19,3 +19,4 @@ Participating hosts are now all running under Linux. There are now 6 hosts, oper
 * Ubuntu
 
 As Android comes with inetd (at least, CyanogenMod does), and bash is readily available for many devices, Android based gadgets ought to be able to participate too.
+For sending text messages to ports, the tasker plugin Send/Expect can be used. I run it from Automagic app, which supports the same API as tasker, and is therefore compatible with the plugins written for tasker. 
