@@ -14,3 +14,6 @@ maybe the forms:
 > signal _host_ **[[update]]** _service1 service2 service3 ..._
 
 could be added, though it remains doubtful whether those would be of any use, rather than merely complicating matters. After all, an [[update]] is meant for helping to run identical versions of services, not to allow selectively updating some, and not updating other services.
+
+To specify specific versions of services, the [[**service**]] service may be extended:  
+> signal _host_ [[**service**]] **version** _service stamp_  
