@@ -4,3 +4,6 @@
 > signal _host_ **[[servicebroker]]** **provider** _service_  
 > signal _host_ **[[servicebroker]]** **provider** _service1 service2 service3 ..._  
 > signal _host_ **[[servicebroker]]** **delegate** _service_
+
+A service broker knows the services offered by individual hosts. It can tell other hosts about those, or forward service requests to suitable hosts.  
+It has also provisions to rebuild that information base, but intended operation is that hosts inform about updates the moment they occur.
