@@ -1,4 +1,4 @@
-formatting used for the descriptions:  
+formatting used for describing services:  
 > text in **bold** is a literal part of the command, "written as is"  
 > so is bold linked text, as in **[[update]]**  
 > _italisized_ words are variables, placeholders. replace against meaningful values.  
