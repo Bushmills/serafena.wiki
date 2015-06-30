@@ -1,7 +1,7 @@
 formatting used for describing services:  
 > text in **bold** is a literal part of the command, "written as is"  
 > so is bold linked text, as in **[[update]]**  
-> _italics_ words are variables, placeholders, to be replaced against meaningful values.  
+> variables and placeholders are _slanted_, to be replaced against meaningful values.  
 > normal text is descriptive, not essential for the command, or not focused on here.
 
 * [[install]]   add a new service handler from pool to host
