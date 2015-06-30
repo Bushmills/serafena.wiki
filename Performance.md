@@ -5,7 +5,7 @@ As there's no authentication, getting requests sent across the net, and replies 
     user    0m0.040s
     sys     0m0.200s
 
-Given times for updates are still based on old service. New service knows time of last update, and can focus on those services changed since that time, which speeds up update considerably.
+Given times for updates are still based on old service. New service knows time of last update, and can focus on those services changed since that time, which speeds up update considerably.  
     time signal all update
     real    0m2.032s
     user    0m0.075s
