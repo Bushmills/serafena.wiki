@@ -15,5 +15,5 @@ maybe the forms:
 
 could be added, though it remains doubtful whether those would be of any use, rather than merely complicating matters. After all, an [[update]] is meant for helping to run identical versions of services, not to allow selectively updating some, and not updating other services.
 
-To get a specific versions of services, the **[[service]]** service may be extended:  
+To get a specific version of a service, the **[[service]]** service may be extended:  
 > signal _host_ **[[service]]** **version** _service stamp_  
