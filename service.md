@@ -4,7 +4,7 @@
 
 planned to change to:
 > signal _host_ **[[service]]** **enable** _service_  
-> signal _host_ **[[service]]** **disable** _service_
+> signal _host_ **[[service]]** **disable** _service_  
 > signal _host_ **[[service]]** **state** _service_  
 
 for better consistency with:
