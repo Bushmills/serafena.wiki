@@ -5,7 +5,8 @@ As there's no authentication, getting requests sent across the net, and replies 
     user    0m0.040s
     sys     0m0.200s
 
-The output amount doesn't seem to affect processing time by much:
+The output amount doesn't seem to affect processing time by much:  
+
     time signal all x date
     real    0m0.228s
     user    0m0.030s
