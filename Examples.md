@@ -1,6 +1,6 @@
 ask all participating hosts to update their services from [[pool]] to the current/most recent version:
 
-    signal all update
+    signal @all update
 
 I have aliased "signal all" to "sa", therefore this could have been written as:
 
@@ -32,7 +32,7 @@ query whether host is able to respond to service backup:
 
 broadcast query to all hosts who can respond to service backup
 
-    signal all services backup
+    signal @all services backup
 
 query service broker for a list of hosts able to respond to service backup:
 
@@ -40,7 +40,7 @@ query service broker for a list of hosts able to respond to service backup:
 
 figure out which hosts are service brokers (services [[provider]] and [[delegate]] help hiding the need to know):
 
-    signal all services servicebroker
+    signal @all services servicebroker
 
 ask service broker on host to completely reinitialise the inventory of hosts and services:
 
@@ -60,8 +60,7 @@ serafena will figure out by itself which hosts act as service brokers.
 
 check (visually) whether clocks on participating hosts are in synchronisation:
 
-    signal all x date     # this may possibly change to:
-    signal @all x date    # read about reason of change in service group
+    signal @all x date
 
 output produced by the above command:
 
@@ -72,13 +71,13 @@ output produced by the above command:
     radxa: Sa 27. Jun 18:25:44 CEST 2015
     raspberry: Sa 27. Jun 18:25:44 CEST 2015
 
-as I have aliased the command "signal all x" to "sax", the above command can also be written as
+as I have aliased the command "signal @all x" to "sax", the above command can also be written as
 
     sax date
 
 expansion and substitution:
 
-    signal all x 'for i in {0..2}; do printf " <%s %d>" "$HOSTNAME" "$i"; done; printf "\n"'
+    signal @all x 'for i in {0..2}; do printf " <%s %d>" "$HOSTNAME" "$i"; done; printf "\n"'
 
     odroid:  <odroid 0> <odroid 1> <odroid 2>
     buffalo:  <buffalo 0> <buffalo 1> <buffalo 2>
@@ -89,7 +88,7 @@ expansion and substitution:
 
 same as multi lined output:
 
-    signal all x 'for i in {0..2}; do printf " <%s %d>\n" "$HOSTNAME" "$i"; done'
+    signal @all x 'for i in {0..2}; do printf " <%s %d>\n" "$HOSTNAME" "$i"; done'
 
     odroid:  <odroid 0>
     odroid:  <odroid 1>
@@ -129,5 +128,5 @@ data storage: unset/erase [[variable]] foo:
 
 [[install]] and enable new [[service]] foo from [[pool]] on all hosts:
 
-    signal all install foo        # install service
-    signal all service foo 1      # enable service
+    signal @all install foo        # install service
+    signal @all service foo 1      # enable service
