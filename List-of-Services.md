@@ -4,8 +4,8 @@ formatting used for describing services:
 > variables and placeholders are _slanted_, to be replaced against meaningful values.  
 > normal text is descriptive, not essential for the command, or not focused on here.
 
-* [[install]]   add a new service handler from pool to host or @group
-* [[uninstall]] remove a service handler from host or @group
+* [[install]]   integrated into [[service]]
+* [[uninstall]] integrated into [[service]]
 * [[pool]]      list or transfer services from pool to host or @group
 * [[update]]    asks host or @group to update installed service handlers from pool
 * [[services]]  show list of service handlers on host or @group
