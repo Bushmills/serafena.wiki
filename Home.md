@@ -1,4 +1,4 @@
-serafena - **Se**rvice **r**equest **a**rchitecture **f**or **e**asy **n**etwork **a**dministration.
+serafena: **Se**rvice **r**equest **a**rchitecture **f**or **e**asy **n**etwork **a**dministration.
 
 Combining features of parallel host/network administration utilities, like ansible or puppet, with network port multiplexers, adding a management layer for provided services. Its purpose is signalling remote execution to participating hosts, of services which are either locally provided, pulled from a service pool, or sent along with the service request. Requests can be sent to single hosts, named groups of hosts, or all hosts.
 
