@@ -130,3 +130,14 @@ data storage: unset/erase [[variable]] foo:
 
     signal @all install foo        # install service
     signal @all service foo 1      # enable service
+
+The last command may eventually have to be:
+
+    signal @all service enable foo
+
+This to allow less ambiguous interpretation of additional forms, as well as easier adding new subcommands:
+
+     signal @all service cat foo
+     signal @all service disable foo
+     signal @all service install foo
+     signal @all service uninstall foo
