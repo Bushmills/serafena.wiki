@@ -2,7 +2,7 @@ ask all participating hosts to update their services from [[pool]] to the curren
 
     signal @all update
 
-I have aliased "signal all" to "sa", therefore this could have been written as:
+I have aliased "signal @all" to "sa", therefore this could have been written as:
 
     sa update
 
