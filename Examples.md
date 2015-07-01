@@ -137,7 +137,7 @@ The last command may eventually have to be:
 
 This to allow less ambiguous interpretation of additional forms, as well as easier adding new subcommands:
 
-> signal **@all** **[[service]]** **cat** _service_             # replacement for:  signal _host_ **[[cat]]** _service_  
-> signal **@all** **[[service]]** **disable** _service_         # replacement for:  signal _host_ **[[service]]** _service_ **0**  
-> signal **@all** **[[service]]** **install** _service_         # replacement for:  signal _host_ **[[uninstall]]** _service_  
-> signal **@all** **[[service]]** **uninstall** _service_       # replacement for:  signal _host_ **[[install]]** _service_  
+> signal _host_ **[[service]]** **cat** _service_             # replacement for:  signal _host_ **[[cat]]** _service_  
+> signal _host_ **[[service]]** **disable** _service_         # replacement for:  signal _host_ **[[service]]** _service_ **0**  
+> signal _host_ **[[service]]** **install** _service_         # replacement for:  signal _host_ **[[uninstall]]** _service_  
+> signal _host_ **[[service]]** **uninstall** _service_       # replacement for:  signal _host_ **[[install]]** _service_  
