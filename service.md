@@ -10,4 +10,3 @@ considered extensions:
 > signal _host_ **[[service]]**  
 > signal _host_ **[[service]]** **info** _service_  
 > signal _host_ **[[service]]** **version** _service_  
-> signal _host_ **[[service]]** **futureextension** _args_  
