@@ -6,7 +6,7 @@ formatting used for describing services:
 
 * [[install]]   add a new service handler from pool to host or @group
 * [[uninstall]] remove a service handler from host or @group
-* [[pool]]      list services, available on pool, or pull a service handler from pool to host or @group
+* [[pool]]      list or transfer services from pool to host or @group
 * [[update]]    asks host or @group to update installed service handlers from pool
 * [[services]]  show list of service handlers on host or @group
 * [[service]]   manipulate service handler on host or @group
