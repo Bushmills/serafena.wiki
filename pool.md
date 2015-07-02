@@ -6,6 +6,8 @@ list [[services]] available from [[pool]] (for [[install]]ation or [[update]]), 
 
 Service [[update]] checks locally installed [[service]] handlers against [[pool]], and transfers the updated [[services]] without interaction, and without the need to know which host services [[pool]].
 
+_stamp_ is a time specification in epoche format
+
 considering to change
 
 > signal _host_ **[[pool]]** **updated** _stamp_  
