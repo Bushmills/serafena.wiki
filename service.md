@@ -11,7 +11,7 @@
 _service_ can also be a space seperated list of services
 
 considered extensions:  
-> signal _host_ **[[service]]** **list** **all**  
+> signal _host_ **[[service]]** **list**  
+
 instead of  
 > signal _host_ **[[service]]** **list** **all**  
-
