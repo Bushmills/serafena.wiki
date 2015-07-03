@@ -4,7 +4,9 @@
 > signal _host_ **[[service]]** **disable** _service_  
 > signal _host_ **[[service]]** **state** _service_  
 > signal _host_ **[[service]]** **cat** _service_  
-
+> signal _host_ **[[service]]** **list**    
+> signal _host_ **[[service]]** **list** _service_  
+> signal _host_ **[[service]]** **list** _service1_ _service2_ _service3_  
 
 considered extensions:  
 > signal _host_ **[[service]]**  
