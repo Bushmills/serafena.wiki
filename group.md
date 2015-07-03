@@ -20,6 +20,6 @@ The thought of introducing an additional way to specify a group came up:
 
 > signal _:group_ _service_ _args_
 
-could change how _service_ is sent to group members:  
+could change how a request is sent to group members:  
 Iteratively, but stopping once a group member has accepted the request (instead of multicasting the request to all group members).  
 One could use this when a service should be executed once only, while some hosts of that group may fail to do so.
