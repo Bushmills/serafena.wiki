@@ -1,5 +1,5 @@
 removed.  
-Replacment is:  
+Replacement is:  
 
 > signal _host_ **[[service]]** **list** **all**  
 > signal _host_ **[[service]]** **list** _service_  
