@@ -21,6 +21,7 @@ ask all hosts to update their services from pool
 
 Recent modifications speeded this up considerably:
 
+    time signal all update
     real    0m0.809s
     user    0m0.070s
     sys     0m0.235s
