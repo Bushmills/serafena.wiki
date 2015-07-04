@@ -1,13 +1,15 @@
 > signal _host_ **[[update]]**  
-> signal **all** **[[update]]**
+> signal **@group** **[[update]]**
+> signal _host_ **[[update]]** **force**  
+> signal **@group** **[[update]]** **force**  
+> signal _host_ **[[update]]**  **pretend**  
+> signal **@group** **[[update]]** **pretend**  
 
 signal a request to host for checking its installed service handlers against those available on [[pool]], and replace the [[update]]d service handlers, by transferring from [[pool]] and installing on host.
 
-The broadcast form may possibly change to:  
-> signal **@all** **[[update]]**
+**force** instructs update to ignore time of last update, and replace all installed service handlers from pool.
 
-which maps with the planned multicast form:
-> signal _@group_ **[[update]]**  
+**pretend** shows the effects of running an update, without actually changing anything.
 
 maybe the forms:  
 > signal _host_ **[[update]]** _service_  
