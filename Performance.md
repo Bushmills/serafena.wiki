@@ -19,11 +19,11 @@ ask all hosts to update their services from pool
     user    0m0.065s
     sys     0m0.190s
 
-Recent modifications speeded this up considerably:  
-    real    0m0.809s  
-    user    0m0.070s  
-    sys     0m0.235s  
+Recent modifications speeded this up considerably:
 
+    real    0m0.809s
+    user    0m0.070s
+    sys     0m0.235s
 
 ask localhost to query 21 times a service broker for a list of hosts answering update requests:
 
