@@ -22,3 +22,5 @@ formatting used for describing services:
 * [[status]]    some host or @group operational parameters (process count, load, installed packages count...) 
 * [[switch]]    power broker (gembird/energenie programmable power strips management)
 * [[switched]]  receiver of power socket change events
+* [[hostname]]  simple diagnostic service handler
+* [[test]]      very volatile service handler, for writing ad-hoc tests
