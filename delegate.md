@@ -2,7 +2,7 @@ ask _host_ to forward a request to another host which is able to respond to _ser
 
 > signal _host_ **[[delegate]]** _service_ _args_
 
-The more general form of requesting a service, as in:
+The more common form of requesting a service, as in:
 
 > signal _host_ _service_ _args_  
 
