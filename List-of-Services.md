@@ -15,6 +15,7 @@ formatting used for describing services:
 * [[servicebroker]]  inventory of services on hosts, is queried by "provider" service 
 * [[group]]     manage @groups
 * [[x]]         pass command line to host or @group for execution
+* [[help]]      show usage summarisation of service
 
 ## user services
 * [[periodic]]  manage execution schedules (current state is evaluation only)
