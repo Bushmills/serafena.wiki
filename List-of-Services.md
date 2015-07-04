@@ -18,9 +18,13 @@ formatting used for describing services:
 * [[help]]      show usage summarisation of service
 
 ## user services
-* [[periodic]]  manage execution schedules (current state is evaluation only)
 * [[status]]    some host or @group operational parameters (process count, load, installed packages count...) 
 * [[switch]]    power broker (gembird/energenie programmable power strips management)
 * [[switched]]  receiver of power socket change events
+
+## experimental services
+* [[periodic]]  manage execution schedules (current state is evaluation only)
+
+## diagnostic services
 * [[hostname]]  simple diagnostic service handler
 * [[test]]      very volatile service handler, for writing ad-hoc tests
