@@ -4,6 +4,7 @@ Combining features of parallel host/network administration utilities, like ansib
 
 Currently, all parts - except the few dependencies - are scripted. It is intended to keep it this way, to allow easy extending and customising. 
 
+* [[License]]
 * [[List of Services]]
 * [[Examples]]
 * [[Dependencies]]
