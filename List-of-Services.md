@@ -4,9 +4,9 @@ formatting used for describing services:
 > variables and placeholders are _slanted_, to be replaced against meaningful values.  
 > normal text is descriptive, not essential for the command, or not focused on here.
 
+## system services
 * [[pool]]      list or transfer services from pool to host or @group
 * [[update]]    asks host or @group to update installed service handlers from pool
-* [[services]]  show list of service handlers on host or @group
 * [[service]]   manipulate service handler on host or @group
 * [[signal]]    signal a service request to a specific host or @group
 * [[variable]]  interface to data storage
@@ -16,6 +16,7 @@ formatting used for describing services:
 * [[group]]     manage @groups
 * [[x]]         pass command line to host or @group for execution
 
+## user services
 * [[periodic]]  manage execution schedules (current state is evaluation only)
 * [[status]]    some host or @group operational parameters (process count, load, installed packages count...) 
 * [[switch]]    power broker (gembird/energenie programmable power strips management)
