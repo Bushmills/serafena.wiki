@@ -1,4 +1,4 @@
-serafena is licensed under the GENERAL PUBLIC LICENSE Version 3
+serafena is licensed under the GNU GENERAL PUBLIC LICENSE Version 3
 
 Full text of the license, decribing your rights and obligations, can be found here:
 
