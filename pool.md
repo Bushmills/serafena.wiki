@@ -1,6 +1,6 @@
 > signal _host_ **[[pool]]**  
 > signal _host_ **[[pool]]** **updated** _stamp_  
-> signal _host_ **[[pool]]** **cat** _service_
+> signal _host_ **[[pool]]** **cat** _service_  
 > signal _host_ **[[pool]]** **installer**  
 > signal _host_ **[[pool]]** **installer** **run**  
 
