@@ -7,7 +7,7 @@ some services require additional but common tools:
 * [[touch]]
 * [[grep]]
 * [[sed]]
-* [[awk]]
+* [[awk]]   (actually, only the [[**status**]] service uses [[awk]] now
 * [[stat]]
 
 Participating hosts are now all running under Linux. There are now 6 hosts, operating under these Linux distributions:
