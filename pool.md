@@ -12,6 +12,7 @@ Service [[update]] checks locally installed [[service]] handlers against [[pool]
 _stamp_ is a time specification in epoche format
 
 
+WIP  
 **installer** shows some informative output how to bootstrap a serafena installation on a new host,
 and provides a copy-and-paste command line for automatic installation.  
 That command involves invoking **installer** **run** which for the time being gives only exemplary output for testing the installer.
