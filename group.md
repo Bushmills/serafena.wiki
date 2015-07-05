@@ -19,6 +19,13 @@ Resulting commands look like:
 > signal _@group_ _service_ _args_
 
 **member** tests whether _host_ is member of _group_, and returns the result by prints 0 (no) or 1 (yes).  
+Multiple hosts to test against will eventually be allowed.  
+Resulting output is expected to look like:  
+
+    0 host1 group
+    1 host2 group
+    1 host3 group
+
 **-=** removed all occurances of _member_ from _group_, if listed there more than once.  
 
 The thought of introducing an additional way to specify a group came up:
