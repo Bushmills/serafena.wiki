@@ -5,7 +5,7 @@ core functionality is built around these programs:
 
 some services require additional but common tools:
 * [[touch]]  service group manages its database as subdirectories with empty files as members 
-* [[grep]]
+* [[grep]] not used much. service help searches for @HELP and @TODO tags.
 * [[sed]]
 * [[awk]]   (actually, only the **[[status]]** service uses [[awk]] now
 * [[stat]] mostly used by services service and update, for file time stamp reading
