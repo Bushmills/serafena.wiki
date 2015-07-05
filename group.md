@@ -8,7 +8,9 @@ planned, only partly implemented yet:
 > signal _host_ **[[group]]** _name_ **+=** _host_  
 > signal _host_ **[[group]]** _name_ **+=** _host1 host2 host3 ..._  
 > signal _host_ **[[group]]** _name_ **-=** _host_  
+> signal _host_ **[[group]]** _name_ **-=** _host1 host2 host3 ..._  
 > signal _host_ **[[group]]** _name_ **member** _host_  
+> signal _host_ **[[group]]** _name_ **dead**  
 
 Manage named host groups, such as "all", "lan" or "webservers".
 
@@ -26,7 +28,27 @@ Resulting output is expected to look like:
     1 host2 group
     1 host3 group
 
-**-=** removed all occurances of _member_ from _group_, if listed there more than once.  
+**dead** uses fping on all members of the specified group, and reports those who don't respond.  
+Using 
+
+> **signal @all [[group]] all dead**  
+
+will therefore ask every host localhost has in its group all to ping every host they have in their local group "all" - quite a lot of pinging breaking loose. Ideally, output should be empty - any host listed is worth to investigate.
+
+>  **signal @all [[group]] -= $(signal localhost [[group]] all dead)**  
+
+removes all hosts which can't be reached by localhost from group all on all hosts.  
+In practice, two steps would be taken, to avoid (trying to) signal removal to the non-responding hosts:  
+
+>  **signal localhost [[group]] -= $(signal localhost [[group]] all dead)**  
+>  **signal @all [[group]] all = $(signal localhost [[group]] all)**  
+
+or, using the sl and sa shortcuts:
+
+>  **sl [[group]] -= $(sl [[group]] all dead)**  
+>  **sa [[group]] all = $(sl [[group]] all)**  
+
+----
 
 The thought of introducing an additional way to specify a group came up:
 
