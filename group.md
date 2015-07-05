@@ -20,7 +20,7 @@ Resulting commands look like:
 
 > signal _@group_ _service_ _args_
 
-**member** tests whether _host_ is member of _group_, and returns the result by prints 0 (no) or 1 (yes).  
+**member** tests whether _host_ is member of _group_, and returns the result by printing 0 (no) or 1 (yes).  
 Multiple hosts to test against will eventually be allowed.  
 Resulting output is expected to look like:  
 
