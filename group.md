@@ -51,6 +51,7 @@ or, using the sl and sa shortcuts:
 First command updated local group all, by removing non-responding hosts.  
 2nd command asks the remaining hosts - those in the updated group all - to accept a duplicate of local group all.
 
+
 ----
 **intrinsic groups** have been added.  
 Members of intrinsic groups are determined algorithmically.  
