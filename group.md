@@ -67,7 +67,7 @@ As this is a costly operation, relatively speaking, the last two also **cache** 
 writing the yielded hostnames to the group. Next time one of these groups is referenced, the cached ("statically assigned") information is used instead.  
 To force finding pool or servicebrokers again, remove the hosts from the group, by emptying the group, as in:
 
-    signal localhost group pool =
+    signal host group pool =
 
 on next reference, the results will be written to group again.
 
