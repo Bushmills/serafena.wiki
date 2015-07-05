@@ -7,6 +7,8 @@ planned, only partly implemented yet:
 > signal _host_ **[[group]]** _name_ **=** _host1 host2 host3 ..._  
 > signal _host_ **[[group]]** _name_ **+=** _host_  
 > signal _host_ **[[group]]** _name_ **+=** _host1 host2 host3 ..._  
+> signal _host_ **[[group]]** _name_ **-=** _host_  
+> signal _host_ **[[group]]** _name_ **member** _host_  
 
 Manage named host groups, such as "all", "lan" or "webservers".
 
@@ -15,6 +17,9 @@ Names can be used instead of "host", in the form of _@group_, to signal service 
 Resulting commands look like:
 
 > signal _@group_ _service_ _args_
+
+**member** tests whether _host_ is member of _group_, and returns the result by prints 0 (no) or 1 (yes).  
+**-=** removed all occurances of _member_ from _group_, if listed there more than once.  
 
 The thought of introducing an additional way to specify a group came up:
 
