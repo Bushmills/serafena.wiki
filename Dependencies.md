@@ -4,7 +4,7 @@ core functionality is built around these programs:
 * [netcat](http://sourceforge.net/projects/netcat/)
 
 some services require additional but common tools:
-* [[touch]]  service group manage its database as subdirectories with empty files as members 
+* [[touch]]  service group manages its database as subdirectories with empty files as members 
 * [[grep]]
 * [[sed]]
 * [[awk]]   (actually, only the **[[status]]** service uses [[awk]] now
