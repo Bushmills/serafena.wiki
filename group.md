@@ -40,13 +40,16 @@ will therefore ask every host localhost has in its group all to ping every host 
 removes all hosts which can't be reached by localhost from group all on all hosts.  
 In practice, two steps would be taken, to avoid (trying to) signal removal to the non-responding hosts:  
 
->  **signal localhost [[group]] -= $(signal localhost [[group]] all dead)**  
+>  **signal localhost [[group]] all -= $(signal localhost [[group]] all dead)**  
 >  **signal @all [[group]] all = $(signal localhost [[group]] all)**  
 
 or, using the sl and sa shortcuts:
 
 >  **sl [[group]] -= $(sl [[group]] all dead)**  
 >  **sa [[group]] all = $(sl [[group]] all)**  
+
+First command updated local group all, by removing non-responding hosts.  
+2nd command asks the remaining hosts - those in the updated group all - to accept a duplicate of local group all.
 
 ----
 
