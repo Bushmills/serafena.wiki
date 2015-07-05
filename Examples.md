@@ -141,3 +141,12 @@ This to allow less ambiguous interpretation of additional forms, as well as easi
 > signal _host_ **[[service]]** **disable** _service_         # replacement for:  signal _host_ **[[service]]** _service_ **0**  
 > signal _host_ **[[service]]** **install** _service_         # replacement for:  signal _host_ **[[uninstall]]** _service_  
 > signal _host_ **[[service]]** **uninstall** _service_       # replacement for:  signal _host_ **[[install]]** _service_  
+
+
+
+Request avalanching:  
+
+    signal @all signal @all signal @all hostname | nl
+
+correctly outputs n³ lines where n is the number of participating hosts.
+
