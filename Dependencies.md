@@ -9,6 +9,7 @@ some services require additional but common tools:
 * [[sed]]
 * [[awk]]   (actually, only the **[[status]]** service uses [[awk]] now
 * [[stat]]
+* [[fping]] enable service group, subcommand dead, to check whether hosts are alive (dead) 
 
 Participating hosts are now all running under Linux. There are now 6 hosts, operating under these Linux distributions:
 * Debian
