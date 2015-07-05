@@ -52,6 +52,22 @@ First command updated local group all, by removing non-responding hosts.
 2nd command asks the remaining hosts - those in the updated group all - to accept a duplicate of local group all.
 
 ----
+**intrinsic groups** have been added.  
+Members of intrinsic groups are determined algorithmically.  
+Still, hosts may be statically assigned to intrinsic groups - in which case, the automatic features are disabled, and they behave like any other group.  
+Removing all hosts from such a group will turn algorithmic host list generation on again.  
+
+Examples for intrinsic groups are:  
+> @others
+> @pool
+> @servicebroker
+
+**@others** contains @all minus myself. **@pool** generates the name(s) of host(s) acting as pool. **@servicebroker** figures out who the servicebroker(s) is (are).  
+As this is a costly operation, relatively speaking, the last two also **cache** that information, by
+writing the yielded hostnames to the group. Next time one of these groups is referenced, the cached ("statically assigned") information is used instead.  
+To force finding pool or servicebrokers again, remove the hosts from the group - on next reference, the results will written to group again.
+
+----
 
 The thought of introducing an additional way to specify a group came up:
 
