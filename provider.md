@@ -1,8 +1,5 @@
-> signal _host_ **[[provider]]** _service_  
-> signal _host_ **[[provider]]** _service1 service2 service3 ..._  
+> signal @servicebroker **[[provider]]** _service_  
+> signal @servicebroker **[[provider]]** _service1 service2 service3 ..._  
 
-Removal candidates - meant to make it unnecessary to know a servicebroker to query directly, but since introduction of pretend groups,  signal @signalbroker ...  achieves the same, just a bit quicker.
-
-services with identical name will still be available on signalbroker, for the query
-
-> signal **@signalbroker** **[[provider]]** _service_
+along with **[[delegate]]** a service found only on a service broker.  
+It can be used to obtain a list of hosts, able to respond to a request for a specified service.
