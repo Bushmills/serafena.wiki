@@ -1,14 +1,12 @@
-planned, only partly implemented yet:
-
 > signal _host_ **[[group]]**  
 > signal _host_ **[[group]]** _name_  
 > signal _host_ **[[group]]** _name_ **=**  
 > signal _host_ **[[group]]** _name_ **=** _host_  
 > signal _host_ **[[group]]** _name_ **=** _host1 host2 host3 ..._  
-> signal _host_ **[[group]]** _name_ **+=** _host_  
-> signal _host_ **[[group]]** _name_ **+=** _host1 host2 host3 ..._  
-> signal _host_ **[[group]]** _name_ **-=** _host_  
-> signal _host_ **[[group]]** _name_ **-=** _host1 host2 host3 ..._  
+> signal _host_ **[[group]]** _name_ **+** _host_  
+> signal _host_ **[[group]]** _name_ **+** _host1 host2 host3 ..._  
+> signal _host_ **[[group]]** _name_ **-** _host_  
+> signal _host_ **[[group]]** _name_ **-** _host1 host2 host3 ..._  
 > signal _host_ **[[group]]** _name_ **member** _host_  
 > signal _host_ **[[group]]** _name_ **dead**  
 
@@ -35,42 +33,44 @@ Using
 
 will therefore ask every host localhost has in its group all to ping every host they have in their local group "all" - quite a lot of pinging breaking loose. Ideally, output should be empty - any host listed is worth to investigate.
 
->  **signal @all [[group]] -= $(signal localhost [[group]] all dead)**  
+>  **signal @all [[group]] - $(signal localhost [[group]] all dead)**  
 
 removes all hosts which can't be reached by localhost from group all on all hosts.  
 In practice, two steps would be taken, to avoid (trying to) signal removal to the non-responding hosts:  
 
->  **signal localhost [[group]] all -= $(signal localhost [[group]] all dead)**  
+>  **signal localhost [[group]] all - $(signal localhost [[group]] all dead)**  
 >  **signal @all [[group]] all = $(signal localhost [[group]] all)**  
 
 or, using the sl and sa shortcuts:
 
->  **sl [[group]] all -= $(sl [[group]] all dead)**  
->  **sa [[group]] all  = $(sl [[group]] all)**  
+>  **sl [[group]] all - $(sl [[group]] all dead)**  
+>  **sa [[group]] all = $(sl [[group]] all)**  
 
 First command updated local group all, by removing non-responding hosts.  
 2nd command asks the remaining hosts - those in the updated group all - to accept a duplicate of local group all.
 
 
 ----
-**intrinsic groups** have been added.  
-Members of intrinsic groups are determined algorithmically.  
-Still, hosts may be statically assigned to intrinsic groups - in which case, the automatic features are disabled, and they behave like any other group.  
+**pretend groups** have been added.  
+Members of pretend groups are determined algorithmically.  
+Still, hosts may be statically assigned to pretend groups - in which case, the automatic features are disabled, and they behave like any other group.  
 Removing all hosts from such a group will turn algorithmic host list generation on again.  
 
-Examples for intrinsic groups are:  
+Examples for pretend groups are:  
 > @others
 > @pool
 > @servicebroker
+> @permanent
 
 **@others** contains @all minus myself. **@pool** generates the name(s) of host(s) acting as pool. **@servicebroker** figures out who the servicebroker(s) is (are).  
 As this is a costly operation, relatively speaking, the last two also **cache** that information, by
-writing the yielded hostnames to the group. Next time one of these groups is referenced, the cached ("statically assigned") information is used instead.  
+writing the found hostnames to the group. Next time one of these groups is referenced, the cached ("statically assigned") information is used instead.  
 To force finding pool or servicebrokers again, remove the hosts from the group, by emptying the group, as in:
 
     signal host group pool =
 
-on next reference, the results will be written to group again.
+on next reference, the results will be written to group again.  
+**@permanent** group may contain hosts with a longer-than-average uptime  
 
 ----
 
