@@ -148,5 +148,6 @@ Request avalanching:
 
     signal @all signal @all signal @all hostname | nl
 
-correctly outputs n³ lines where n is the number of participating hosts.
-
+correctly outputs n³ lines where n is the number of participating hosts.  
+The small step towards a selfsustaining amplification attack is left as exercise to the reader.
+ 
