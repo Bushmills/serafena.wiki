@@ -4,4 +4,4 @@
 
 A service broker knows the services offered by individual hosts. It can tell other hosts about those, or forward service requests to suitable hosts.  
 It has also provisions to rebuild that information base, but intended operation is that hosts inform about updates the moment they occur.  
-The [[inventory]] service build that information base, which is used by **[[provider]]** and **[[delegate]]** services. These three services together provide what characterises a service broker.
+The **[[inventory]]** service build that information base, which is used by **[[provider]]** and **[[delegate]]** services. These three services together provide what characterises a service broker.
