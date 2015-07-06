@@ -12,7 +12,7 @@ formatting used for describing services:
 * [[variable]]  interface to data storage
 * [[provider]]  obtain information who provides a specified service
 * [[delegate]]  forward service request to a provider
-* [[servicebroker]]  inventory of services on hosts, is queried by "provider" service 
+* [[inventory]] maintain service -> host mapping. used by **[[provider]]** and **[[delegate]]** services
 * [[group]]     manage @groups
 * [[x]]         pass command line to host or @group for execution
 * [[help]]      show usage summarisation of service
