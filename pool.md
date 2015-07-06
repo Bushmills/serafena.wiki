@@ -24,3 +24,7 @@ considering to change
 to
 
 > signal _host_ **[[pool]]** **since** _stamp_  
+
+----
+I'm considering to remove the installer from pool service, and make it into its own service handler.  
+Mostly, because   signal @pool installer    reads somewhat easier than   signal @pool pool installer - of the questions I receive, this is one of the more frequent ones - albeit logical, it seems to be counterintuitive.
