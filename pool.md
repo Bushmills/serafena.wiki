@@ -27,4 +27,4 @@ to
 
 ----
 I'm considering to remove the installer from pool service, and make it into its own service handler.  
-Mostly, because   signal @pool installer    reads somewhat easier than   signal @pool pool installer - of the questions I receive, this is one of the more frequent ones - albeit logical, it seems to be counterintuitive.
+Mostly, because   signal @pool installer    reads somewhat easier than   signal @pool pool installer - of the questions I receive, this is one of the more frequent ones - albeit logical, it seems to be counterintuitive. It may be renamed too, to avoid mixing it up with service **[[install]]** - maybe **bootstrap** is a better choice.
