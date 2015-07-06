@@ -2,6 +2,8 @@
 > signal _host_ **[[service]]** **state** _service_  
 > signal _host_ **[[service]]** **stamp**  
 > signal _host_ **[[service]]** **stamp** _service_  
+> signal _host_ **[[service]]** **provider**  
+> signal _host_ **[[service]]** **provider** _service_  
 > signal _host_ **[[service]]** **list**  
 > signal _host_ **[[service]]** **list** _service_  
 > signal _host_ **[[service]]** **cat** _service_  
@@ -12,8 +14,8 @@
 
 _service_ can also be a space seperated list of services
 
-**state**, **stamp** and **list** are very similar, only differing in the order of displayed columns.  
-As general rule: the name of the subcommand determines the contents of first column, $HOSTNAME shows in column 3. Rest falls into place.  
+**state**, **stamp**, **provider** and **list** are very similar, only differing in the order of displayed columns.  
+As general rule: the name of the subcommand determines the contents of first column, hostname shows in column 3. Rest falls into place.  **provider** puts hostname into first column.
 This is meant to simplify output parsing.
 
 **install** fetches a service from pool, it must still be **enable**d to become executable.  
