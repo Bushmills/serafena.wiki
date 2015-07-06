@@ -19,5 +19,5 @@ As general rule: the name of the subcommand determines the contents of first col
 This is meant to simplify output parsing.
 
 **install** fetches a service from pool, it must still be **enable**d to become executable.  
-**cat** is meant to allow extrospective service management in heterogeneous service provisioning environments. Which is another way of saying that it may be superfluous, but will be around as long as it doesn't hurt.
+**cat** is meant to allow extrospective service inspection in heterogeneous service provisioning environments. Which is another way of saying that it may be superfluous, but will be around as long as it doesn't hurt.
 
