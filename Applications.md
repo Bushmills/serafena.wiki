@@ -23,6 +23,7 @@ Easy too. Unless somebody wants a graph, displaying data collected from many mac
 * [graph](http://demo.munin-monitoring.org/vpn/odroid.vpn/entropy_lanwide.html) / [source](munin plugin entropy) : entropy
 * [graph](http://demo.munin-monitoring.org/vpn/odroid.vpn/forks_lanwide.html) / [source](munin plugin forks) : forks per second
 * [graph](http://demo.munin-monitoring.org/vpn/odroid.vpn/load_lanwide.html) / [source](munin plugin load) : 15 minute load averages
+* [graph](http://demo.munin-monitoring.org/vpn/odroid.vpn/memused_lanwide.html) / [source](munin plugin mem) : RAM use
 
 Still a lot of duplicated code - the plugins differ from each other by minute aspects only: Seen one, seen all. Those may be good candidates for what munin calls multigraph plugins, but that's a different construction site.
 
