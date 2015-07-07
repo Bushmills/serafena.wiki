@@ -22,8 +22,23 @@ Clearly, the second approch is cumbersome, if the goal is to provide several ser
 To combine the best of both approaches, [[facette]]s were introduced:
 
 A single service handler contains the code for all related services.  
-An extra line is added for each facette, givng the facette name (using a specific syntactic rule).  
+An extra line is added for each facette, giving the facette name (using a specific syntactic rule).  
 During installation of that service handler on a host, those lines are extracted.  
 Actual representation of facettes in the service handler directory is as symbolic links from facettes to the actual service handler. These symlinks are created during installation, and removed when service gets uninstalled.
+
+That mentioned "specific syntactic rule" is now:
+
+    # @FACETTE name1 name2 name3
+
+multiple @FACETTE lines may exist, in which case they are all considered. Therefore, the above example can also be written as:
+
+    ... (some text)
+    # @FACETTE name1
+    ... (some code)
+    # @FACETTE name2
+    ... (some more code)
+    # @FACETTE name2
+
+A good convention could be to use a @FACETTE tag right above the function which implements the code for that particular facette.
 
 It is thought of combining all "system" services into one single service handler, every system service a facette of that server handler. This should simplify bootstrapping serafena on new hosts.
