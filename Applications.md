@@ -16,9 +16,15 @@ Should NAS trigger backups on device, the solution would be straightforward - si
 Rather than focusing on solving this problem, I noticed that both the power strip requirements, and the backup trigger from NAS to online devices, belonged to the same problem domain: messaging requests or intentions to various targets.
 That's when I started putting a simple command dispatcher together, called from xinetd. netcat was used to send the triggers.  
 This worked just fine - no surprise, complexity was low too.  I started to think "What else could I use this for" -specifically for and with problems involving a few machines. I remembered a task which I had put aside some time ago, because I had no satisfactory solution at that time: Multi-host [munin](http://munin-monitoring.org/) graphs. Munin, actually [hosted on github](https://github.com/munin-monitoring/munin) too, could be seen as a Network Monitoring System, only that it can monitor and graph a lot of other things than networks. Commonly, a munin server acquires data from munin nodes - those run a thin software layer, interfacing periodical server polls to calls of plugins on the node. Those produce the data, which is returned to the server, and voila, [pretty pictures](http://demo.munin-monitoring.org/).  
-Easy too. Unless somebody wants a graph, displaying data collected from many machines which are not munin nodes. One could put the knowledge how to contact and acquire data from other machines into a plugin on one machine, which is polled by server. But as one wants to keep the plugins simple, this is not really the place to code networked data exchange basics into.  But here I had now the right framework, able to do just that. Therefore, multi-host munin plugins was the next application - given that the whole LAN-wide data acquisition was now just a single line consisting of a simple command, the resulting plugins became rather simple too. They graph counts of [processes](http://demo.munin-monitoring.org/vpn/odroid.vpn/processes_lanwide.html) and 
-[installed packages](http://demo.munin-monitoring.org/vpn/odroid.vpn/packages_lanwide.html), show uptime, entropy and forks per second. In comparison to many other munin plugins, I find these refreshingly simple  
- [source of munin plugin lanwide uptime] (munin plugin uptimes)
+Easy too. Unless somebody wants a graph, displaying data collected from many machines which are not munin nodes. One could put the knowledge how to contact and acquire data from other machines into a plugin on one machine, which is polled by server. But as one wants to keep the plugins simple, this is not really the place to code networked data exchange basics into.  But here I had now the right framework, able to do just that. Therefore, multi-host munin plugins was the next application - given that the whole LAN-wide data acquisition was now just a single line consisting of a simple command, the resulting plugins became rather simple too. They currently show:
+* counts of [processes](http://demo.munin-monitoring.org/vpn/odroid.vpn/processes_lanwide.html)
+* [installed packages](http://demo.munin-monitoring.org/vpn/odroid.vpn/packages_lanwide.html)
+* [uptime](http://demo.munin-monitoring.org/vpn/odroid.vpn/uptime_lanwide.html)
+* [entropy](http://demo.munin-monitoring.org/vpn/odroid.vpn/entropy_lanwide.html)
+* [forks per second](http://demo.munin-monitoring.org/vpn/odroid.vpn/forks_lanwide.html)
+
+In comparison to many other munin plugins, I find these refreshingly simple:  
+[source of munin plugin lanwide uptime](munin plugin uptimes)
 
 
 Please ignore the way numbers and text are formatting in the legend and table of values. Those aren't quite right - this munin version is from trunk, and actively being worked on.  
