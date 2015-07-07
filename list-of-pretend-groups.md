@@ -7,11 +7,13 @@
 **@others** contains @all minus myself.   
 **@pool** generates the name(s) of host(s) acting as pool.  
 **@servicebroker** figures out who the servicebroker(s) is (are).  
-As this is a costly operation, relatively speaking, the last two groups also **cache** that information, by writing the found hostnames to the group. Next time one of these groups is referenced, the cached ("statically assigned") information is used instead.  
+As this is a costly operation, relatively speaking, the last two groups also **cache** that information, by populating them with the found hostnames. This results in the groups losing their special "pretend" characteristic, and henceforth, they behaves like any other old group: reading from those groups results in returning the cached ("statically assigned") members.  
 
-To force finding pool or servicebrokers again, remove the hosts from the group, by emptying the group, as in:
+The groups will regain their "pretend" characteristic when all members are removed. This is done by:  
 
+    signal host group servicebroker =
     signal host group pool =
 
-on next reference, the results will be written to group again.  
+on next reference, fresh results will be written to group again.  
+
 **@permanent** group may contain hosts with a longer-than-average uptime  
