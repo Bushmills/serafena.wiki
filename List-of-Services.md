@@ -13,8 +13,8 @@ formatting used for describing services:
 * [[inventory]] maintain service -> host mapping. used by **[[provider]]** and **[[delegate]]** services
 * [[provider]]  obtain information who provides a specified service
 * [[delegate]]  forward service request to a provider
-* [[connect]]
-** [[disconnect]]
+- [[connect]]
+- [[disconnect]]
 
 * [[group]]     manage @groups
 * [[x]]         pass command line to host or @group for execution
