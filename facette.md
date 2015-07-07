@@ -1,4 +1,4 @@
-Introducing multi-facetted services, starting with **[[inventory]]**:
+Introducing multi-facetted services, starting with service **[[inventory]]**:
 
 Frequently, a group of services are associated with a host role.  
 Prior to [[facette]]s those services could be managed as discrete service handler files, or in one service handler, provided as subcommands.  
