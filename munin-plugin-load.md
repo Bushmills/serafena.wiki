@@ -28,7 +28,7 @@
     
     do_fetch()  {
        awk '$1 == "hostname"  { printf $3 ".value " }
-            $1 == "load"  { print  $5 }' $state
+            $1 == "load"      { print  $5 }' $state
     }
     
     do_${1:-fetch}
