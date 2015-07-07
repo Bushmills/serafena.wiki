@@ -3,7 +3,7 @@
     #%# family=auto
     #%# capabilities=autoconf
     PATH="/misc/bin:$PATH"
-    state="$MUNIN_PLUGSTATE/lanwide.status"                                     # cache status output in this file
+    state="$MUNIN_PLUGSTATE/lanwide.status"                             # cache status output in this file
     
     do_autoconf()  {
        choice=(yes no)
