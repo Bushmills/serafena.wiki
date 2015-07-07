@@ -25,5 +25,5 @@ A single service handler contains the code for all related services.
 An extra line is added for each facette, givng the facette name (using a specific syntactic rule).  
 During installation of that service handler on a host, those lines are extracted.  
 Actual representation of facettes in the service handler directory is as symbolic links from facettes to the actual service handler. These symlinks are created during installation, and removed when service gets uninstalled.
- 
- 
+
+It is thought of combining all "system" services into one single service handler, every system service a facette of that server handler. This should simplify bootstrapping serafena on new hosts.
