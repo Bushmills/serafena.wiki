@@ -24,6 +24,8 @@ Easy too. Unless somebody wants a graph, displaying data collected from many mac
 * [graph](http://demo.munin-monitoring.org/vpn/odroid.vpn/forks_lanwide.html) / [source](munin plugin forks) : forks per second
 * [graph](http://demo.munin-monitoring.org/vpn/odroid.vpn/load_lanwide.html) / [source](munin plugin load) : 15 minute load averages
 
+Still a lot of duplicated code - the plugins differ from each other by minute aspects only. Those may be good candidates for what munin calls multigraph plugins, but that's a different construction site.
+
 Please ignore the way numbers and text are formatting in the legend and table of values in the graphs. Those aren't quite right - this munin version is from trunk, and actively being worked on.  
 
 Next step was thinking of replacing a parallel remote command execution facility, named ansible, which I was evaluating, as a precursor of getting into puppet management of network server configuration. Some aspects of ansible didn't please me, especially the cumbersomeness, or even impossibility, to get command line variable expansion right. From "thinking" to "adding a remote execution service" it was only a small step, and it got expansion right this time! The result I found much more useful than the package I had installed for the same purpose before.  
