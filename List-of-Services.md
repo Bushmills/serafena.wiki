@@ -10,9 +10,12 @@ formatting used for describing services:
 * [[service]]   manipulate service handler on host or @group
 * [[signal]]    signal a service request to a specific host or @group
 * [[variable]]  interface to data storage
+* [[inventory]] maintain service -> host mapping. used by **[[provider]]** and **[[delegate]]** services
 * [[provider]]  obtain information who provides a specified service
 * [[delegate]]  forward service request to a provider
-* [[inventory]] maintain service -> host mapping. used by **[[provider]]** and **[[delegate]]** services
+* [[connect]]
+** [[disconnect]]
+
 * [[group]]     manage @groups
 * [[x]]         pass command line to host or @group for execution
 * [[help]]      show usage summarisation of service
