@@ -19,5 +19,5 @@ and literally:
     signal buffalo signal @servicebroker $1 $host
 
 (host is passed in variable, and event type - connect or disconnect - passed as argument)  
-The command version of **signal** is a very simple shell function, only able to signal to a single host, no @groups supported. Those are not needed, because handling of group @servicebroker is delegated with the request to buffalo.
+The command version of **signal** is a very simple shell function, only able to signal to a single host, no @groups supported. Those are not needed, because expanding of group @servicebroker is delegated with the request to buffalo.
 
