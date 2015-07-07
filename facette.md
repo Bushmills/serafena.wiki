@@ -19,4 +19,11 @@ for each command, its own service handler was needed.
 
 Clearly, the second approch is cumbersome, if the goal is to provide several services which are functional related, or dependent on each other. But the first approach introduced the need of greater verbosity for formulating a request.
 
-To combine the best of both approaches, [[facette]]s were introduced.
+To combine the best of both approaches, [[facette]]s were introduced:
+
+A single service handler contains the code for all related services.  
+An extra line is added for each facette, givng the facette name (using a specific syntactic rule).  
+During installation of that service handler on a host, those lines are extracted.  
+Actual representation of facettes in the service handler directory is as symbolic links from facettes to the actual service handler. These symlinks are created during installation, and removed when service gets uninstalled.
+ 
+ 
