@@ -11,8 +11,8 @@ But the VPN server doesn't (want/need to) know about servicebrokers. It merely w
 It *does* know about a serafena host, but not about it's role: The LAN gateway.  
 What VPN server can do now is to signal to LAN gateway the request to signal to a servicebroker that a particular host has connected or disconnected. These requests looks like:  
 
-> signal **gateway** **[[signal]] **@servicebroker** **connect** _host_  
-> signal **gateway** **[[signal]] **@servicebroker** **disconnect** _host_  
+> signal **gateway** **[[signal]]** **@servicebroker** **connect** _host_  
+> signal **gateway** **[[signal]]** **@servicebroker** **disconnect** _host_  
 
 and literally:
 
