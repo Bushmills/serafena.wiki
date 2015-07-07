@@ -1,1 +1,1 @@
-[[List of Service]]
+[[List of Services]]
