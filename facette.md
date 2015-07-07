@@ -41,4 +41,17 @@ multiple @FACETTE lines may exist, in which case they are all considered. Theref
 
 A good convention could be to use a @FACETTE tag right above the function which implements the code for that particular facette.
 
+Dispatching to code which deals with a request to a facette of a service is easy:  
+The service handler receives the name of the desired facette as variable $service.  
+Rather than bulding a case statement, or the equivalent using if/elif flow control, I like to dispatch by function name, as in:
+
+
+    facette_foo()  { echo "code for facette foo"; }
+    facette_bar()  { echo "code for facette bar"; }
+    # in $service is the requested facette passed:
+    type -t facette_$service > /dev/null &&
+    facette_$service $@
+
+This construct modularises code for facettes better than - possibly nested - conditionals do. I find it easier to maintain, specifically, to extend.
+
 It is thought of combining all "system" services into one single service handler, every system service a facette of that server handler. This should simplify bootstrapping serafena on new hosts.
