@@ -22,6 +22,7 @@ Easy too. Unless somebody wants a graph, displaying data collected from many mac
 * [graph](http://demo.munin-monitoring.org/vpn/odroid.vpn/uptime_lanwide.html) / [source](munin plugin uptime) : uptimes
 * [graph](http://demo.munin-monitoring.org/vpn/odroid.vpn/entropy_lanwide.html) / [source](munin plugin entropy) : entropy
 * [graph](http://demo.munin-monitoring.org/vpn/odroid.vpn/forks_lanwide.html) / [source](munin plugin forks) : forks per second
+* [graph](http://demo.munin-monitoring.org/vpn/odroid.vpn/load_lanwide.html) / [source](munin plugin load) : 15 minute load averages
 
 Please ignore the way numbers and text are formatting in the legend and table of values in the graphs. Those aren't quite right - this munin version is from trunk, and actively being worked on.  
 
