@@ -5,15 +5,15 @@ Prior to [[facette]]s those services could be managed as discrete service handle
 
 There different approaches looked like either:  
 
-> signal host service subcommand1
-> signal host service subcommand2
+    signal host service subcommand1
+    signal host service subcommand2
 
 installing one single service handler provided all subcommands.
 
 or like - if subcommand were implemented as discrete services - :
 
-> signal host command1  
-> signal host command2
+    signal host command1  
+    signal host command2
 
 for each command, its own service handler was needed.
 
