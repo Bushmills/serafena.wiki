@@ -10,7 +10,8 @@ formatting used for describing services:
 * [[service]]   manipulate service handler on host or @group
 * [[signal]]    signal a service request to a specific host or @group
 * [[variable]]  interface to data storage
-* [[inventory]] maintain service -> host mapping. used by **[[provider]]** and **[[delegate]]** services
+* [[inventory]] maintain service -> host mapping. used by **[[provider]]** and **[[delegate]]** services  
+It also provides, as [[facette]]s, these services:
  * [[provider]]  obtain information who provides a specified service
  * [[delegate]]  forward service request to a provider
  * [[connect]]
