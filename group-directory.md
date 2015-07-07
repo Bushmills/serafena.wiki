@@ -3,4 +3,4 @@ The directory, named after a group, where service **[[group]]** stores group mem
 
 Query all hosts for the location of [group directories] (group directory):
 
-    signal @all 'echo $groups'
+    signal @all x 'echo $groups'
