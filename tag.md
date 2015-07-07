@@ -1,1 +1,1 @@
-* @FACETTE name   :   [[facette]]s
+* [@FACETTE name] (facette)
