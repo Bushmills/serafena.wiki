@@ -1,5 +1,7 @@
 > signal **@servicebroker** **[[delegate]]** _service_ _args_  
 
+This service is a [[facette]] of service **[[inventory]]**  
+
 along with **[[provider]]** a service found only on a service broker.  
 ask service broker to forward request to a host which is able to respond to _service_  
 The more common form of requesting a service, as in:  
