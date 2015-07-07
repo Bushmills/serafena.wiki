@@ -17,6 +17,6 @@ or like - if subcommand were implemented as discrete services - :
 
 for each command, its own service handler was needed.
 
-Clearly, the second approch is cumbersome, if the goal is to provide several functional related, or dependent on each other, services. But the first approach introduced the need of greater verbosity for formulating a request.
+Clearly, the second approch is cumbersome, if the goal is to provide several services which are functional related, or dependent on each other. But the first approach introduced the need of greater verbosity for formulating a request.
 
 To combine the best of both approaches, [[facette]]s were introduced.
