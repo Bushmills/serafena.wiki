@@ -1,0 +1,22 @@
+Introducing multi-facetted services, starting with **[[inventory]]**:
+
+Frequently, a group of services are associated with a host role.  
+Prior to [[facette]]s those services could be managed as discrete service handler files, or in one service handler, provided as subcommands.  
+
+There different approaches looked like either:  
+
+> signal host service subcommand1
+> signal host service subcommand2
+
+installing one single service handler provided all subcommands.
+
+or like - if subcommand were implemented as discrete services - :
+
+> signal host command1  
+> signal host command2
+
+for each command, its own service handler was needed.
+
+Clearly, the second approch is cumbersome, if the goal is to provide several functional related, or dependent on each other, services. But the first approach introduced the need of greater verbosity for formulating a request.
+
+To combine the best of both approaches, [[facette]]s were introduced.
