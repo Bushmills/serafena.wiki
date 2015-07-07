@@ -6,6 +6,7 @@ Currently, all parts - except the few dependencies - are scripted. It is intende
 
 * [[License]]
 * [[List of Services]]
+* [[List of Concepts]]
 * [[Examples]]
 * [[Dependencies]]
 * [[Performance]]
