@@ -12,10 +12,10 @@ installing one single service handler provided all subcommands.
 
 or like - if subcommand were implemented as discrete services - :
 
-    signal host command1  
-    signal host command2
+    signal host service1  
+    signal host service2
 
-for each command, its own service handler was needed.
+each service required its own service handler.
 
 Clearly, the second approch is cumbersome, if the goal is to provide several services which are functional related, or dependent on each other. But the first approach introduced the need of greater verbosity for formulating a request.
 
