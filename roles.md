@@ -1,0 +1,1 @@
+A host applies or volunteers for a role. If the application is accepted, the hostname is added to the group with the name describing the role. For example, all service brokers are members of @servicebroker.
