@@ -16,6 +16,7 @@ It also provides, as [[facette]]s, these services:
  * [[delegate]]  forward service request to a provider
  * [[connect]]
  * [[disconnect]]
+ * [[welcome]]
 * [[group]]     manage @groups
 * [[x]]         pass command line to host or @group for execution
 * [[help]]      show usage summarisation of service
