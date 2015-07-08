@@ -41,8 +41,8 @@ multiple @FACETTE lines may exist, in which case they are all considered. Theref
 
 A good convention could be to use a @FACETTE tag right above the function which implements the code for that particular facette.
 
-Dispatching to code which deals with a request to a facette of a service is easy:  
-The service handler receives the name of the desired facette as variable $service.  
+Dispatching to code within a service handler which deals with a request to a facette of a service is easy:  
+The service handler receives the name of the desired facette as the value assigned to variable $service.  
 Rather than bulding a case statement, or the equivalent using if/elif flow control, I like to dispatch by function name, as in:
 
 
