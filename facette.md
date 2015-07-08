@@ -23,7 +23,7 @@ To combine the best of both approaches, [[facette]]s were introduced:
 
 A single service handler contains the code for all related services.  
 An extra line is added for each facette, giving the facette name (using a specific syntactic rule).  
-During installation of that service handler on a host, those lines are extracted.  
+During installation of that service handler to a host, those lines are extracted.  
 Actual representation of facettes in the service handler directory is as symbolic links from facettes to the actual service handler. These symlinks are created during installation, and removed when service gets uninstalled.
 
 That mentioned "specific syntactic rule" is now:
