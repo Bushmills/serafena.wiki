@@ -16,3 +16,6 @@ Here is what is supposed to happen, as currently planned and partially implement
  * that host is removed from **[[group]]** all
  * actions sent by that host through the **[[lost]]** service request are executed
  * and removed
+
+The log, taken from servicebroker, when host banana boots, looks like this:
+![host joining session log](http://scarydevilmonastery.net/lost.png)
