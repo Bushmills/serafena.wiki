@@ -16,7 +16,7 @@ It also provides, as [[facette]]s, these services:
  * [[delegate]]  forward service request to a provider
  * [[connect]]
  * [[disconnect]]
- * [[lost]]   -  or maybe  [[parted]]  or a short word, meaning "do what I told you what to do through this service when I left]] 
+ * [[lost]]   -  or maybe  [[parted]]  or a short word, meaning "With this service I pass instructions on to you to execute when the situation arises that I'm not available any longer" 
 * [[welcome]]
 * [[group]]     manage @groups
 * [[x]]         pass command line to host or @group for execution
