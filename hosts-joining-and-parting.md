@@ -3,10 +3,11 @@ Here is what is supposed to happen, as currently planned and partially implement
 
 * **[[connect]]**
  * a servicebroker receives information, that a host wishes to connect.
- * **[[group]]** all is updated, and host receives a **[[welcome]]** 
+ * host is asked to **[[update]]** its services. This verifies that host speaks serafenish.
+ * **[[group]]** all is updated, and host receives a **[[welcome]]**
 * **[[welcome]]**
- * sent to the joining host, it now knows that it can ask for custom actions.
- * it gives servicebroker information, how those custom actions can be undone, when the host parts again, by sending a **[[lost]]** service request to servicebroker, with the required actions as arguments.
+ * sent to the joining host, it can now ask for custom introductory actions. The **[[welcome]]** service handler tries to source a file /etc/serafena.welcome for that purpose. Consider this a configuration file. 
+ * it gives servicebroker information, how those custom actions can be undone, when it parts again, by sending a **[[lost]]** service request to servicebroker, with the required actions as arguments.
 * **[[lost]]**
  * service request on servicebroker receives and stores those for the connecting host.
 * be a valued member of the host community 
