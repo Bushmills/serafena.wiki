@@ -1,3 +1,4 @@
+> signal _host_ **[[service]]**  
 > signal _host_ **[[service]]** **state**  
 > signal _host_ **[[service]]** **state** _service_  
 > signal _host_ **[[service]]** **stamp**  
