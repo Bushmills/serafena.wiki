@@ -1,7 +1,8 @@
 # G
-* [[groups]] aggregate hosts into named entities and can be used _in lieu_ of singular hosts for sending service requests to.
-### H
-* [[hosts joining and parting]]  what happens when a host connects or disconnects
+* [[groups]] aggregate hosts into named entities and can be used _in lieu_ of singular hosts for sending service requests to.  
+## H
+* [[hosts joining and parting]]  what happens when a host connects or disconnects  
+#++ P
 * [pools](pool) are service repositories hosts can install services from, update their services against, or ask to bootstrap an installation to a machine not formerly associated with serafena.
 * [[services]] are offered by participating hosts, and invoked by sending a **service request**
 * [[tags]], embeddeded in service handlers, control some of their operational or information provisioning aspects
