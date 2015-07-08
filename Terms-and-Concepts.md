@@ -1,4 +1,6 @@
-### ABCDEFG
+### ABCDE
+### F
+### G
 * [[groups]] aggregate hosts into named entities and can be used _in lieu_ of singular hosts for sending service requests to.  
 
 ### H
