@@ -16,7 +16,7 @@
        [[ $state -ot $state.ref ]] &&                           # cached status file needs renewal if older than that
        signal @munin status > $state                            # renew cached status when older than reference file 
     cat << EOF
-    graph_title count of packages installed on LAN host
+    graph_title multihost installed packages count
     graph_vlabel package count
     graph_category multihost
     graph_args --base 1000 -l 0
