@@ -16,7 +16,7 @@
        [[ $state -ot $state.ref ]] &&                           # cached status file needs renewal if older than that
        signal @munin status > $state                            # renew cached status when older than reference file 
     cat << EOF
-    graph_title 15 min load averages of LAN host
+    graph_title multihost 15 min load averages
     graph_vlabel load
     graph_category multihost
     graph_args --base 1000 -l 0
