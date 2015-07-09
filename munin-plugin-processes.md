@@ -3,7 +3,7 @@
     #%# family=auto
     #%# capabilities=autoconf
     PATH="/misc/bin:$PATH"
-    state="$MUNIN_PLUGSTATE/lanwide.status"           # cache status output in this file
+    state="$MUNIN_PLUGSTATE/lanwide.status"     # cache status output in this file
     
     do_autoconf()  {
        choice=(yes no)
@@ -12,9 +12,9 @@
     }
     
     do_config()  {
-       touch -d NOW-2min "$state.ref"                 # reference time file: timestamp 2 minutes ago
-       [[ $state -ot $state.ref ]] &&                 # cached status file needs renewal if older than that
-       signal @munin status > $state                  # renew cached status when older than reference file 
+       touch -d NOW-2min "$state.ref"           # reference time file: timestamp 2 minutes ago
+       [[ $state -ot $state.ref ]] &&           # cached status file needs renewal if older than that
+       signal @munin status > $state            # renew cached status when older than reference file 
     cat << EOF
     graph_title multihost processes count
     graph_vlabel number of processes
