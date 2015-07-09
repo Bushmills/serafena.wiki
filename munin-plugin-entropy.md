@@ -16,7 +16,7 @@
        [[ $state -ot $state.ref ]] &&                           # cached status file needs renewal if older than that
        signal @munin status > $state                            # renew cached status when older than reference file 
     cat << EOF
-    graph_title entropy
+    graph_title multihost entropy
     graph_vlabel bytes
     graph_category multihost
     graph_args --base 1000 -l 0
