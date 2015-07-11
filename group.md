@@ -7,6 +7,9 @@
 > signal _host_ **[[group]]** _name_ **+** _host1 host2 host3 ..._  
 > signal _host_ **[[group]]** _name_ **-** _host_  
 > signal _host_ **[[group]]** _name_ **-** _host1 host2 host3 ..._  
+> signal _host_ **[[group]]** _name_ **from** _host_  
+> signal _host_ **[[group]]** _name_ **to** _host_  
+> signal _host_ **[[group]]** _name_ **to** _@group_  
 > signal _host_ **[[group]]** _name_ **member** _host_  
 > signal _host_ **[[group]]** _name_ **dead**  
 
@@ -25,6 +28,8 @@ Resulting output is expected to look like:
     0 host1 group
     1 host2 group
     1 host3 group
+
+**from** and **to** synchronise groups between hosts.
 
 **dead** uses fping on all members of the specified group, and reports those who don't respond.  
 Using 
