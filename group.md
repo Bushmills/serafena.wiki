@@ -29,7 +29,12 @@ Resulting output is expected to look like:
     1 host2 group
     1 host3 group
 
-**from** and **to** synchronise groups between hosts.
+**from** and **to** synchronise groups between hosts:
+
+    signal gateway group lan to @others 
+
+ask gateway to send a copy of its lan group (gateway may be a dhcp server) to all except to itself.  
+The **others** groups is a **[[pretend group]]** consisting of (all - localhost).
 
 **dead** uses fping on all members of the specified group, and reports those who don't respond.  
 Using 
