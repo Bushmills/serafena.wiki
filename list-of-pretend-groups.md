@@ -19,4 +19,4 @@ on next reference, fresh results will be written to group again.
 **@permanent** group may contain hosts with a longer-than-average uptime  
 
 [[pretend group]]s receive their special characteristic through a hidden file named ".pretend" in the [[group directory]].
-An attempt to read from an empty group causes the group reading code to check for existence of that ".pretend" file. In case it exist, it is sourced. Its standard output will be taken as list of group members.
+An attempt to read from an empty group causes the group reading code to check for existence of that ".pretend" file. If existing, it is sourced. Its standard output will be taken as list of group members.
