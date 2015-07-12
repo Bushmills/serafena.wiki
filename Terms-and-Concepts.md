@@ -1,4 +1,6 @@
 ### A
+* [[authentication]] is needed to verify that the originator of a request is entitled to  
+
 ### B
 ### C
 ### D
