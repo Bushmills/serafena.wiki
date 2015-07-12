@@ -5,8 +5,8 @@ These, on the other hand, should not bog down neither the sending nor the receiv
 
 Currently this method is thought of, to give some protection again unauthorised requests, network sniffing and replay attacks, while not requiring opening any additional network connection:
 
-An additional argument is send with any service request. Instead of **<service> [arguments]**, it becomes
-**<request authentication token> <service> [arguments]**  
+An additional argument is send with any service request. Instead of **<service> \[arguments\]**, it becomes
+**<request authentication token> <service> \[arguments\]**  
 
 The request authentication token is contructed from  
 
