@@ -33,4 +33,5 @@ When recipient receives a request with an authentication token, its actions are:
 * XOR secret with request count and with random, then hash the result using the specified hash type (or default)
 * compare the result against the received hash
 * if they match, the request is authenticated.
- 
+
+sender and receiver of requests maintain their request count - which goes into the hash as protection against replay attacks - independently. receiver may provide a service which returns the current request count for requests from the querying sender, so it can sync with the receiver, should need be. receiver ought to never change request count in any other way than incrementing up to 2⁶³-1, then wrap to 0. request counters should be persistent through reboots. If that's not possible, all hosts should be asked to request their current count, which is then initialised to a random number.
