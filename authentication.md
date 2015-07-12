@@ -1,7 +1,7 @@
 Attempting to address [issue](https://github.com/Bushmills/serafena/issues/1), provisions for minimal authentication screening have been added.
 
-The problem: The only restriction at this time is through the list of permitted hosts, taken care of by xinetd. Given that any thusly permitted host can simply signal a request for execution of any command with root privileges on the receiving host, this is clearly not enough. Some more protection against unauthorised requests is needed.   
-These, on the other hand, should not bog down neither the sending nor the receiving machine not increase network load by ping-ponging components of the authentication protocol.  
+The problem: The only restriction at this time is through the list of permitted hosts, taken care of by xinetd. Given that any thusly permitted host can simply signal a request for execution of any command with root privileges on the receiving host, this is clearly not enough. Some better protection against unauthorised requests is needed.   
+These, on the other hand, should not bog down neither the sending nor the receiving machine nor increase network load by ping-ponging components of the authentication protocol.  
 
 Currently this method is thought of, to give some protection again unauthorised requests, network sniffing and replay attacks, while not requiring opening any additional network connection:
 
