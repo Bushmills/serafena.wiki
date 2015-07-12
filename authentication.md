@@ -13,8 +13,9 @@ it becomes
 
     <request authentication token> <service> [arguments]
 
-The request authentication token is one of the two forms:
+The request authentication token can be one of the forms:
 
+    hostname
     hostname:hash
     hostname:hash:hashtype
 
