@@ -13,12 +13,9 @@ it becomes
 
     <request authentication token> <service> [arguments]
 
-The request authentication token is contructed from
+The request authentication token is one of the two forms:
 
     hostname:hash
-
-or
-
     hostname:hash:hashtype
 
 _hostname_ is the name of the requesting host, thereby neatly solving the problem of providing that bit of information for callbacks. hash is a sha256 hash of   _secret_ XOR _random_ XOR _request count_.  
