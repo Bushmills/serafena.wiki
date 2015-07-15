@@ -3,8 +3,8 @@ Here is what is supposed to happen, as currently planned and partially implement
 
 * **[[connect]]**
  * a servicebroker receives information, that a host wishes to connect.
-  * a connect request can come from different sources, such as dhcp servers, vpn servers, but from the host itself.
-  * serafena is tolerant against more than one connect requests for the same host. Requests other than the first will be ignored. There must be a disconnect request before a new connect request is answered to.
+   * a connect request can come from different sources, such as dhcp servers, vpn servers, but from the host itself.
+   * serafena is tolerant against more than one connect requests for the same host. Requests other than the first will be ignored. There must be a disconnect request before a new connect request is answered to.
  * host is asked to **[[update]]** its services. This verifies that host speaks serafenish.
  * **[[group]]** all is updated, and host receives a **[[welcome]]**
 * **[[welcome]]**
