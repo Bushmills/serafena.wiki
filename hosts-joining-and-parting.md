@@ -15,6 +15,6 @@ Here is what is supposed to happen, as currently planned and partially implement
 * **[[disconnect]]**
  * servicebroker receives a service request to **[[disconnect]]** a host
  * that host is removed from **[[group]]** all
- * actions sent by that host through the **[[lost]]** service request are executed
+ * actions sent by that host through the **[[testament]]** service request are executed
  * and removed
 
