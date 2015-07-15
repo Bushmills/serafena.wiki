@@ -6,7 +6,7 @@ Here is what is supposed to happen, as currently planned and partially implement
  * host is asked to **[[update]]** its services. This verifies that host speaks serafenish.
  * **[[group]]** all is updated, and host receives a **[[welcome]]**
 * **[[welcome]]**
- * sent to the joining host, it can now ask for custom introductory actions. The standard **[[welcome]]** service handler tries to source a file /etc/serafena.welcome for that purpose. Consider this a configuration file. 
+ * sent to the joining host, it can now ask for custom introductory actions. The [standard **welcome** service handler](https://github.com/Bushmills/serafena/blob/master/signal.handler/service_welcome) tries to source a file /etc/serafena.welcome for that purpose. Consider this a configuration file. 
  * this file contains also instructions to servicebroker, how those custom actions can be undone again, when the host parts, formulated as a **[[testament]]** service request to servicebroker, with the disconnect actions as arguments.
 * **[[testament]]**
  * service request on servicebroker receives and stores those for the connecting host.
