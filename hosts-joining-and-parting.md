@@ -7,9 +7,10 @@ Here is what is supposed to happen, as currently planned and partially implement
  * **[[group]]** all is updated, and host receives a **[[welcome]]**
 * **[[welcome]]**
  * sent to the joining host, it can now ask for custom introductory actions. The **[[welcome]]** service handler tries to source a file /etc/serafena.welcome for that purpose. Consider this a configuration file. 
- * this file contains also instructions to servicebroker, how those custom actions can be undone again, when the host parts, formulated as a **[[lost]]** service request to servicebroker, with the required actions as arguments.
-* **[[lost]]**
+ * this file contains also instructions to servicebroker, how those custom actions can be undone again, when the host parts, formulated as a **[[testament]]** service request to servicebroker, with the disconnect actions as arguments.
+* **[[testament]]**
  * service request on servicebroker receives and stores those for the connecting host.
+ * multiple testaments are allowed, and will be appended to already deposited testaments
 * be a valued member of the host community 
 * **[[disconnect]]**
  * servicebroker receives a service request to **[[disconnect]]** a host
