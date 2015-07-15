@@ -1,5 +1,5 @@
 This is work in progress, and details of the process may still change.  
-Here is what is supposed to happen, as currently planned and partially implemented:
+Here is what is supposed to happen, as currently planned and partially implemented (actually, this is what has been implemented and happens as described here):
 
 * **[[connect]]**
  * a servicebroker receives information, that a host wishes to connect.
