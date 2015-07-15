@@ -54,4 +54,5 @@ Rather than bulding a case statement, or the equivalent using if/elif flow contr
 
 This construct modularises code for facettes better than - possibly nested - conditionals do. I find it easier to maintain, specifically, to extend.
 
-It is thought of combining all "system" services into one single service handler, every system service a facette of that server handler. This should simplify bootstrapping serafena on new hosts.
+It is thought of combining all "system" services into one single service handler, every system service a facette of that server handler. Those services may also be integrated with "the actual server", which is the script, invoked by xinetd. It is currently named "dispatch" but could get renamed to "serafena" any time. Letting that file deal with incoming requests and reply to them at the same time should, in addition to simplifying bootstrapping serafena on new hosts, also speed up execution a bit.
+
