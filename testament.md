@@ -1,8 +1,10 @@
 show names of hosts with a testament deposited:  
 > signal **@servicebroker** **[[testament]]**
 
+
 show the testament of the specified host:
 > signal **@servicebroker** **[[testament]]** _host_
+
 
 deposit a testament, or extend an already deposited testament:  
 > signal **@servicebroker** **[[testament]]** _host_ _commands ..._  
