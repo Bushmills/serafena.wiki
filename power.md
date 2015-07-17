@@ -12,8 +12,9 @@ Any host may now ask any member of group power to access their connected devices
 * by socket
 
 Most flexible method is by assigned device name. By MAC, socket is the least ambiguous method, but requires a higher level of detail knowledge about the addressed device (the power strip MAC, and the socket number a device has been connected to). By socket alone is a way if the host <-> power strip MAC relation has already been determined - this method is used when **[[power]]** service delegates a switch event to the host with physical access to the addressed power rail.  
-I recommend using name addressing for general use. Referring to a device by name results in service **[[power]]** to first translate name to MAC+socket, then sends the event to host with MAC connected, specifying slot on that device.
-   
+I recommend using name addressing for general use. Referring to a device by name results in service **[[power]]** to first translate name to MAC+socket, then sends the event to host with MAC connected, specifying slot on that device.  
+service **[[power]]** also provides facilities to assign MAC+slot pairs to names and query them.
+
 ... WIP ...
 
     power on/off/toggle/state  addr MAC socket    # device on socket at addr MAC on/off/toggle/state
