@@ -15,11 +15,16 @@
 
 Manage named host groups, such as "all", "lan" or "webservers".
 
-Names can be used instead of "host", in the form of _@group_, to signal service requests to a set of hosts. 
+Names can be used instead of "host", in the forms of _@group_ or _:group_, to signal service requests to a set of hosts, or to one single host in a set of hosts.
 
 Resulting commands look like:
 
-> signal _@group_ _service_ _args_
+> signal _@group_ _service_ _args_  
+> signal _:group_ _service_ _args_  
+
+First example sends request of _service_ to all members of _group_.  
+Second example sends request of _service_ to a single member of _group_.
+
 
 **member** tests whether _host_ is member of _group_, and returns the result by printing 0 (no) or 1 (yes).  
 Multiple hosts to test against will eventually be allowed.  
