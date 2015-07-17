@@ -24,7 +24,7 @@ It also provides, as [[facette]]s, these services:
 
 ## user services
 * [[status]]    some host or @group operational parameters (process count, load, installed packages count...) 
-* [[switch]]    power broker (gembird/energenie programmable power strips management)
+* [[power]]    power broker (gembird/energenie programmable power strips management)
 * [[switched]]  receiver of power socket change events
 
 ## experimental services
