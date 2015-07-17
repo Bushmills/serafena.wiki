@@ -1,0 +1,24 @@
+replacement for service **[[switch]]**, which delegated specifics to external "steckdose" script.  
+service **[[power]]** integrates those specifics into the service, making an external script unnecessary.  
+
+Hosts with Energenie Programmable Power Strips connected, controlled through the utility sispmctl, become power brokers. With the supplied version of the [serafena.welcome] (https://github.com/Bushmills/serafena/blob/master/signal.handler/serafena.welcome) configuration file, they assume this role automatically, and inform other hosts about their capability.  
+
+Upon detection of an Energenie USB controlled power strip, those hosts install and enable this service **[[power]]**, make to other power brokers known what MAC they power strip connected to them has, and add themselves to the group of power brokers.
+
+Any host may now ask any member of group power to access their connected devices, using one of three provided addressing modes:
+ 
+* by MAC, socket
+* by assigned device name
+* by socket
+
+Most flexible method is by assigned device name. By MAC, socket is the least ambiguous method, but requires a higher level of detail knowledge about the addressed device (the power strip MAC, and the socket number a device has been connected to). By socket alone is a way if the host <-> power strip MAC relation has already been determined - this method is used when **[[power]]** service delegates a switch event to the host with physical access to the addressed power rail.  
+I recommend using name addressing for general use. Referring to a device by name results in service **[[power]]** to first translate name to MAC+socket, then sends the event to host with MAC connected, specifying slot on that device.
+   
+
+# power on/off/toggle/state  addr MAC socket    # device on socket at addr MAC on/off/toggle/state
+# power on/off/toggle/state  name devicename    # device with name on/off/toggle/state
+# power on/off/toggle/state  socket n           # device on socket on power strip connected to localhost on/off/toggle/state
+
+# power translate addr MAC socket       convert MAC socket to device label
+# power translate name name             convert device label to MAC socket
+# power give name MAC socket name       give a name to device plugged into MAC socket
