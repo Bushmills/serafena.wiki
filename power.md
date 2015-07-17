@@ -15,10 +15,10 @@ Most flexible method is by assigned device name. By MAC, socket is the least amb
 I recommend using name addressing for general use. Referring to a device by name results in service **[[power]]** to first translate name to MAC+socket, then sends the event to host with MAC connected, specifying slot on that device.
    
 
-# power on/off/toggle/state  addr MAC socket    # device on socket at addr MAC on/off/toggle/state
-# power on/off/toggle/state  name devicename    # device with name on/off/toggle/state
-# power on/off/toggle/state  socket n           # device on socket on power strip connected to localhost on/off/toggle/state
+    power on/off/toggle/state  addr MAC socket    # device on socket at addr MAC on/off/toggle/state
+    power on/off/toggle/state  name devicename    # device with name on/off/toggle/state
+    power on/off/toggle/state  socket n           # device on socket on power strip connected to localhost on/off/toggle/state
 
-# power translate addr MAC socket       convert MAC socket to device label
-# power translate name name             convert device label to MAC socket
-# power give name MAC socket name       give a name to device plugged into MAC socket
+    power translate addr MAC socket       convert MAC socket to device label
+    power translate name name             convert device label to MAC socket
+    power give name MAC socket name       give a name to device plugged into MAC socket
