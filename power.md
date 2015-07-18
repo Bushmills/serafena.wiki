@@ -47,7 +47,7 @@ Show MAC, socket of all names:
 
 > signal _host_ **[[power]]** **where**
 
-As the commands above are only processed by a host with the **[[power**]] service installed, you'd
+As the commands above are only processed by a host with the **[[power]]** service installed, you'd
 generally not name a _host_ explicitely, but refer to a host of the **power** group. Those hosts are called "power brokers".
  
 Hosts with Energenie Programmable Power Strips connected, controlled through the utility sispmctl, become power brokers. With the supplied version of the [serafena.welcome] (https://github.com/Bushmills/serafena/blob/master/signal.handler/serafena.welcome) configuration file, they assume this role automatically, and inform other hosts about their capability.  
@@ -61,29 +61,7 @@ signal **:power** power _cmd_ _args_
 The command to turn on the hot melt glue gun could then look like:  
     signal :power power on name gluegun
 
-WIP
 ____
 
-
-replacement for service **[[switch]]**, which delegated specifics to external "steckdose" script.  
+This **[[power]]** service replaces service **[[switch]]**, which delegated power strip specifics to an external "steckdose" script.  
 service **[[power]]** integrates those specifics into the service, making an external script unnecessary.  
-
-Any host may now ask any member of group power to access their connected devices, using one of three provided addressing modes:
- 
-* by MAC, socket
-* by assigned device name
-* by socket
-
-Most flexible method is by assigned device name. By MAC, socket is the least ambiguous method, but requires a higher level of detail knowledge about the addressed device (the power strip MAC, and the socket number a device has been connected to). By socket alone is a way if the host <-> power strip MAC relation has already been determined - this method is used when **[[power]]** service delegates a switch event to the host with physical access to the addressed power rail.  
-I recommend using name addressing for general use. Referring to a device by name results in service **[[power]]** to first translate name to MAC+socket, then sends the event to host with MAC connected, specifying slot on that device.  
-service **[[power]]** also provides facilities to assign MAC+slot pairs to names and query them.
-
-... WIP ...
-
-    power on/off/toggle/state  addr MAC socket    # device on socket at addr MAC on/off/toggle/state
-    power on/off/toggle/state  name devicename    # device with name on/off/toggle/state
-    power on/off/toggle/state  socket n           # device on socket on power strip connected to localhost on/off/toggle/state
-
-    power translate addr MAC socket       convert MAC socket to device label
-    power translate name name             convert device label to MAC socket
-    power give name MAC socket name       give a name to device plugged into MAC socket
