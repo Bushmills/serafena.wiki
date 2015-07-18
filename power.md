@@ -47,7 +47,19 @@ Show MAC, socket of all names:
 
 > signal _host_ **[[power]]** **where**
 
+As the commands above are only processed by a host with the **[[power**]] service installed, you'd
+generally not name a _host_ explicitely, but refer to a host of the **power** group. Those hosts are called "power brokers".
+ 
+Hosts with Energenie Programmable Power Strips connected, controlled through the utility sispmctl, become power brokers. With the supplied version of the [serafena.welcome] (https://github.com/Bushmills/serafena/blob/master/signal.handler/serafena.welcome) configuration file, they assume this role automatically, and inform other hosts about their capability.  
 
+Upon detection of an Energenie USB controlled power strip, those hosts install and enable the **[[power]]** service, make to other power brokers known what MAC the power strip connected to them has, and add themselves to the **power** group.
+
+Therefore, the **[[power]]** service can be requested from a power broker like:
+
+signal **:power** power _cmd_ _args_
+
+The command to turn on the hot melt glue gun could then look like:  
+    signal :power power on name gluegun
 
 WIP
 ____
@@ -55,10 +67,6 @@ ____
 
 replacement for service **[[switch]]**, which delegated specifics to external "steckdose" script.  
 service **[[power]]** integrates those specifics into the service, making an external script unnecessary.  
-
-Hosts with Energenie Programmable Power Strips connected, controlled through the utility sispmctl, become power brokers. With the supplied version of the [serafena.welcome] (https://github.com/Bushmills/serafena/blob/master/signal.handler/serafena.welcome) configuration file, they assume this role automatically, and inform other hosts about their capability.  
-
-Upon detection of an Energenie USB controlled power strip, those hosts install and enable this service **[[power]]**, make to other power brokers known what MAC they power strip connected to them has, and add themselves to the group of power brokers.
 
 Any host may now ask any member of group power to access their connected devices, using one of three provided addressing modes:
  
