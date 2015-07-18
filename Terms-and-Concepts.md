@@ -2,6 +2,8 @@
 * [[authentication]] is needed to verify that the originator of a request is entitled to  
 
 ### B
+* [[broker]]s can intermediate between hosts requesting a service, and hosts, capable of providing a service.
+
 ### C
 ### D
 ### E
