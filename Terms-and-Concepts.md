@@ -26,7 +26,7 @@
 
 ### Q
 ### R
-* [[roles]] describe hosts' specialised capabilities they can offer without requiring to be addressed by hostname. Examples are servicebrokers, pools, powerbrokers.
+* [[role]]s describe hosts' specialised capabilities they can offer without requiring to be addressed by hostname. Examples are servicebrokers, pools, powerbrokers.
 
 ### S
 * [[services]] are offered by participating hosts, and invoked by sending a **service request**
