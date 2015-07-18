@@ -13,7 +13,41 @@ first group commands are put into an orthogonal command/mode matrix:
 commands are:  on, off, toggle, status  
 modes are: addr, name, socket
 
-These commands affect power socket states, allowing them to be addressed by a method specified through _mode_
+These commands affect power socket states, allowing them to be addressed by a method specified through _mode_:
+
+* addr:  by power strip MAC and enumerated socket 1..4
+* name:  by symbolic name, representing MAC, socket
+* socket: by socket number alone, implying power strips locally connected to host. No provision exit yet to address more than one power strip - the thought is to enumerate sockets over all connected power strips on that host, sorted according MAC, thereby treating the power strips as one with higher socket count. Addressing by socket is done by service **[[power]]**, after determining the host to send a request to. Unless there is only one power strip connected altogether, it is not recommended to address a power strip by this method.
+
+Examples:
+
+    signal host power on addr 01:01:51:40:d0 2
+    signal host power toggle addr 01:01:51:3a:64 4
+    signal host power state name charger
+
+command state returns 0 or 1, according power state of the addressed socket.
+
+
+The second command group doesn't address sockets or power strips.  
+creates an alias _name_ for socket address _MAC_ _socket_:
+
+> signal _host_ **[[power]]** **name** _MAC_ _socket_ _name_
+
+Henceforth, _name_ can be used with socket addressing comments
+
+Leaving the name out returns the given name for the specified socket:
+
+> signal _host_ **[[power]]** **name** _MAC_ _socket_
+
+Resolve a name to MAC, socket (show what MAC, socket _name_ refers to)
+
+> signal _host_ **[[power]]** **where** _name_
+
+Show MAC, socket of all names:
+
+> signal _host_ **[[power]]** **where**
+
+
 
 WIP
 ____
