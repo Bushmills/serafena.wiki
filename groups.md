@@ -9,4 +9,17 @@ Refer to all hosts in a group:
 Refer to one (arbitrary) host in a group:  
 > signal :group _service_ _args_
 
+Output may look like:  
+    bushmills@odroid$ signal @all hostname
+    odroid
+    buffalo
+    cubie
+    banana
+    radxa
+    vpn
+    raspberry
+    bushmills@odroid$ signal :all hostname
+    banana
+
+
 A special type of groups are [[pretend group]]s: The members of pretend groups are determined algorithmically. Oher than that, their use is identical.
