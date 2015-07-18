@@ -9,7 +9,8 @@ Refer to all hosts in a group:
 Refer to one (arbitrary) host in a group:  
 > signal :group _service_ _args_
 
-Output may look like:  
+Output may look like:
+
     bushmills@odroid$ signal @all hostname
     odroid
     buffalo
@@ -18,6 +19,7 @@ Output may look like:
     radxa
     vpn
     raspberry
+    
     bushmills@odroid$ signal :all hostname
     banana
 
