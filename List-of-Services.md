@@ -33,3 +33,6 @@ It also provides, as [[facette]]s, these services:
 ## diagnostic services
 * [[hostname]]  simple diagnostic service handler
 * [[test]]      very volatile service handler, for writing ad-hoc tests
+
+## planned or thought of
+* [[package]]  interface to the package manager, providing essential commands like list, install, remove, update ... . Meant to hide differences between different package manager and provide an access method common for all hosts.  What it needs is some service name wildcarding, to allow **[[pool]]** to choose the most appropriate flavour of service at install time.
