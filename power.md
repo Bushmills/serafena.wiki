@@ -63,5 +63,4 @@ The command to turn on the hot melt glue gun could then look like:
 
 ____
 
-This **[[power]]** service replaces service **[[switch]]**, which delegated power strip specifics to an external "steckdose" script.  
-service **[[power]]** integrates those specifics into the service, making an external script unnecessary.  
+This **[[power]]** service replaces service **[[switch]]**, which delegated power strip specifics to an external "steckdose" script.  Service **[[power]]** integrates those specifics into the service, making an external script unnecessary.  
