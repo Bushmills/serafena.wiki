@@ -1,3 +1,7 @@
+Brokers act as intermediate between hosts requesting a service, and hosts, capable of providing that service.
+
+Examples of brokers:
+
 * service brokers (as inventories of services on hosts, they know how to delegate requests)
 * power brokers (those know how to control programmable power strips, and where those power strips are connected) 
 * information brokers:
