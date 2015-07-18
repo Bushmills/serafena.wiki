@@ -1,3 +1,24 @@
+Generic invocation is:
+
+> signal _host_ **[[power]]** _command_ _args_
+
+_command_ are divided into two groups:
+* talking to power strip
+* administrative, such as name to device database related
+
+first group commands are put into an orthogonal command/mode matrix:
+
+> signal _host_ **[[power]]** _command_ _mode_ _args_
+
+commands are:  on, off, toggle, status  
+modes are: addr, name, socket
+
+These commands affect power socket states, allowing them to be addressed by a method specified through _mode_
+
+WIP
+____
+
+
 replacement for service **[[switch]]**, which delegated specifics to external "steckdose" script.  
 service **[[power]]** integrates those specifics into the service, making an external script unnecessary.  
 
