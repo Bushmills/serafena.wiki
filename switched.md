@@ -1,2 +1,0 @@
-used by power strip owners to signal accomplished **[[switch]]**-events to hosts, specifying the power socket id and the new power state.  
-Receivers of these requests use this information mostly to reflect changed sockets states on a display of some sort. For example, the "desktop" computer  (that's the Odroid U3 - what makes it "desktop" is that its video output is most frequently routed to a monitor. It is also the machine with the most powerful CPU, making it suited for interactive use) updates the icon of a corresponding desktop object.
