@@ -15,7 +15,7 @@ again connected to different devices, by desktop icons, and by Android mobile de
 Obviously the involved devices needed to do some talking to each other. It was obvious too that several devices would be involved in a single power controlling event.  
 Hardcoding the knowledge what devices to talk to felt wrong, especially as the environment could be called "volatile" - I wanted to be able to pull things apart, reassemble them in a different way, and be able to return to working order without redesigning the setup, or edit a zillion of config files on different computers.  
 That was when it became clear that I wanted to limit the amount of knowledge each individual device had about the setup, and put that knowledge into "the net".  
-
+I'm now able to simply plug any power strip into any available USB port, and refer to the power sockets by symbolic name, which I can use to send power events to, or read from. Configuration effort when replugging is now zero, serafena will know how and where to find the strips.
 ____
 backup
 ____
@@ -23,7 +23,7 @@ At the same time, another problem needed a better solution: Backups to NAS. Thro
 Should NAS trigger backups on device, the solution would be straightforward - simply ssh to each device, and launch the backup - so it seemed. It turned out that this NAS (a Zyxel NSA320 with [FFP](http://zyxel.nas-central.org/wiki/FFP-stick) extension) needed some more work for unattended remote logins, as it came up with some library version conflict when trying to run ssh from a cronjob, while interactively, from console, everything was fine.  
 Rather than focusing on solving this problem, I noticed that both the power strip requirements, and the backup trigger from NAS to online devices, belonged to the same problem domain: messaging requests or intentions to various targets.
 That's when I started putting a simple command dispatcher together, called from xinetd. netcat was used to send the triggers.  
-This worked just fine - no surprise, complexity was low too.  I started to think "What else could I use this for" -specifically for and with problems involving a few machines. I remembered a task which I had put aside some time ago, because I had no satisfactory solution at that time:
+This worked just fine - no surprise, complexity was low too.  I started to think "What else could I use this for" - specifically for and with problems involving a few machines. I remembered a task which I had put aside some time ago, because I had no satisfactory solution at that time:
 
 ____
  Multi-host [munin](http://munin-monitoring.org/) graphs.
