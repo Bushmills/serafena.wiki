@@ -1,4 +1,4 @@
-Brokers act as intermediate between hosts requesting a service, and hosts, capable of providing that service.
+Brokers act as intermediate between hosts requesting a service or seeking information, and hosts, capable of providing that service or information.
 
 Examples of brokers:
 
