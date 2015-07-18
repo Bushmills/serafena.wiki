@@ -7,7 +7,7 @@
 ### C
 ### D
 ### E
-* [[events]] members of group "event" receive requests which result from something happening somewhere.
+* [[events]] are signalled to members of group "event". Those will receive requests resulting from something happening somewhere.
 
 ### F
 ### G
