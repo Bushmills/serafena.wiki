@@ -19,7 +19,7 @@ The request authentication token can be one of the forms:
     hostname:hash
     hostname:hash:hashtype
 
-_hostname_ is the name of the requesting host, thereby neatly solving the problem of providing that bit of information for callbacks. hash is a sha256 hash of   _secret_ XOR _random_ XOR _request count_.  
+_hostname_ is the name of the requesting host, thereby neatly solving the problem of providing that bit of information for callbacks. hash is a sha256 hash of   _secret_ XOR UID XOR _random_ XOR _request count_.  
 _secret_ is a number between 1 and 2⁶³-1, installed on all participating machines, readable by serafena (supposedly root) user alone.  _random_ is concatenated with resulting hash, serving only as additional factor into hashing, to avoid the hash is result of request count and _secret_ alone.
 
 hash is optional. This allows recipient to respond to service requests by machines which don't know _secret_, should recipient choose to honour the request. Recipient could also decide to answer the request as a less privileged user.
@@ -31,7 +31,7 @@ When recipient receives a request with an authentication token, its actions are:
 * strip random number from hash
 * read count of requests received by the sending host
 * read secret
-* XOR secret with request count and with random, then hash the result using the specified hash type (or default)
+* XOR secret with request count, UID of user permitted to send requests, and with random, then hash the result using the specified hash type (or default)
 * compare the result against the received hash
 * if they match, the request is authenticated.
 
