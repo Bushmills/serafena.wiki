@@ -5,7 +5,9 @@ Generic invocation is:
 _command_ are divided into two groups:
 * talking to power strip
 * administrative, such as name to device database related
+
 ____
+
 first group commands are put into an orthogonal command/mode matrix:
 
 > signal _host_ **[[power]]** _command_ _mode_ _args_
@@ -26,9 +28,13 @@ Examples:
     signal host power state name charger
 
 command state returns 0 or 1, according to power state of the addressed socket.
+
 ____
+
 The second command group doesn't address sockets or power strips. Instead, commands from this group are of informative nature, or administrate the name database.
+
 ____
+
 create an alias _name_ for socket address _MAC_ _socket_:
 
 > signal _host_ **[[power]]** **name** _MAC_ _socket_ _name_
@@ -38,15 +44,21 @@ Henceforth, _name_ can be used for addressing sockets
 Leaving the name out returns the name assigned to the specified socket:
 
 > signal _host_ **[[power]]** **name** _MAC_ _socket_
+
 ____
+
 Resolve a name to MAC, socket (show what MAC, socket _name_ refers to)
 
 > signal _host_ **[[power]]** **where** _name_
+
 ____
+
 Return MAC(s) of power strips connected to _host_:  
 
 > signal _host_ **[[power]]** **mac**
+
 ____
+
 Show host name, followed by MAC  
 Meant to be used like   
     signal @power power host
@@ -54,11 +66,15 @@ Meant to be used like
 to aid rebuilding the database containing the MAC <-> host relationships:
 
 > signal _host_ **[[power]]** **host**
+
 ____
+
 Show MAC, socket of all names:
 
 > signal _host_ **[[power]]** **where**
+
 ____
+
 As the commands above are only processed by a host with the **[[power]]** service installed, you'd
 generally not name a _host_ explicitely, but refer to a host of the **power** group. Those hosts are called "power brokers".
 
