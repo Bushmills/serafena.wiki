@@ -26,41 +26,42 @@ Examples:
     signal host power state name charger
 
 command state returns 0 or 1, according power state of the addressed socket.
-
-
+____
 The second command group doesn't address sockets or power strips.  
-creates an alias _name_ for socket address _MAC_ _socket_:
+____
+create an alias _name_ for socket address _MAC_ _socket_:
 
 > signal _host_ **[[power]]** **name** _MAC_ _socket_ _name_
 
-Henceforth, _name_ can be used with socket addressing comments
+Henceforth, _name_ can be used for addressing sockets
 
-Leaving the name out returns the given name for the specified socket:
+Leaving the name out returns the name assigned to the specified socket:
 
 > signal _host_ **[[power]]** **name** _MAC_ _socket_
-
+____
 Resolve a name to MAC, socket (show what MAC, socket _name_ refers to)
 
 > signal _host_ **[[power]]** **where** _name_
-
+____
 Return MAC(s) of power strips connected to _host_:  
 
 > signal _host_ **[[power]]** **mac**
-
+____
 Show host name, followed by MAC  
 Meant to be used like   
     signal @power power host
+
 to aid rebuilding the database containing the MAC <-> host relationships:
 
 > signal _host_ **[[power]]** **host**
-
+____
 Show MAC, socket of all names:
 
 > signal _host_ **[[power]]** **where**
-
+____
 As the commands above are only processed by a host with the **[[power]]** service installed, you'd
 generally not name a _host_ explicitely, but refer to a host of the **power** group. Those hosts are called "power brokers".
- 
+
 Hosts with Energenie Programmable Power Strips connected, controlled through the utility sispmctl, become power brokers. With the supplied version of the [serafena.welcome] (https://github.com/Bushmills/serafena/blob/master/signal.handler/serafena.welcome) configuration file, they assume this role automatically, and inform other hosts about their capability.  
 
 Upon detection of an Energenie USB controlled power strip, those hosts install and enable the **[[power]]** service, make to other power brokers known what MAC the power strip connected to them has, and add themselves to the **power** group.
