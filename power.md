@@ -45,7 +45,14 @@ Resolve a name to MAC, socket (show what MAC, socket _name_ refers to)
 
 Return MAC(s) of power strips connected to _host_:  
 
-> signal _host_ **[[power]]** mac
+> signal _host_ **[[power]]** **mac**
+
+Show host name, followed by MAC  
+Meant to be used like   
+    signal @power power host
+to aid rebuilding the database containing the MAC <-> host relationships:
+
+> signal _host_ **[[power]]** **host**
 
 Show MAC, socket of all names:
 
