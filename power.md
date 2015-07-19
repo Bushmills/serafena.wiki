@@ -5,7 +5,7 @@ Generic invocation is:
 _command_ are divided into two groups:
 * talking to power strip
 * administrative, such as name to device database related
-
+____
 first group commands are put into an orthogonal command/mode matrix:
 
 > signal _host_ **[[power]]** _command_ _mode_ _args_
@@ -25,9 +25,9 @@ Examples:
     signal host power toggle addr 01:01:51:3a:64 4
     signal host power state name charger
 
-command state returns 0 or 1, according power state of the addressed socket.
+command state returns 0 or 1, according to power state of the addressed socket.
 ____
-The second command group doesn't address sockets or power strips.  
+The second command group doesn't address sockets or power strips. Instead, commands from this group are of informative nature, or administrate the name database.
 ____
 create an alias _name_ for socket address _MAC_ _socket_:
 
