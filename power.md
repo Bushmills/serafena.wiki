@@ -19,7 +19,6 @@ These commands affect power socket states, allowing them to be addressed by a me
 
 * addr:  by power strip MAC and enumerated socket 1..4
 * name:  by symbolic name, representing MAC, socket
-* socket: by socket number alone, implying power strips locally connected to host. No provision exit yet to address more than one power strip - the thought is to enumerate sockets over all connected power strips on that host, sorted according MAC, thereby treating the power strips as one with higher socket count. Addressing by socket is done by service **[[power]]**, after determining the host to send a request to. Unless there is only one power strip connected altogether, it is not recommended to address a power strip by this method.
 
 Examples:
 
