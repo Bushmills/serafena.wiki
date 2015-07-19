@@ -13,7 +13,7 @@ first group commands are put into an orthogonal command/mode matrix:
 > signal _host_ **[[power]]** _command_ _mode_ _args_
 
 commands are:  on, off, toggle, status  
-modes are: addr, name, socket
+modes are: addr, name
 
 These commands affect power socket states, allowing them to be addressed by a method specified through _mode_:
 
