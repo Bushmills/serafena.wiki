@@ -27,7 +27,7 @@
     
     
     do_fetch()  {
-       awk '$2 == "load" { print $1 ".value", $4 }' $state
+       awk '$2 == "load" { print $1 ".value", $6 }' $state
     }
     
     do_${1:-fetch}
