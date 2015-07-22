@@ -22,13 +22,12 @@
     graph_args --base 1000 -l 0
     graph_scale no
     EOF
-    awk '$1 == "hostname" { print $3 ".label", $3;
-                            print $3 ".type DERIVE" }' $state
+    awk '$2 == "forks" { print $1 ".label", $1
+                         print $1 ".type DERIVE" }' $state
     }
     
     do_fetch()  {
-       awk '$1 == "hostname"  { printf $3 ".value " }
-            $1 == "forks"     { print  $3 }' $state
+        awk '$2 == "forks" { print $1 ".value", $4 }' $state
     }
     
     do_${1:-fetch}
