@@ -1,4 +1,4 @@
-Closest thing to an installation procedure at this time is the "deploy" function in the serafena support script. It is intended to add an "install" bootstrap facette to the **[pool]** service, but currently that exists only in a rudimentary form.
+Closest thing to an installation procedure at this time is the "deploy" function in the serafena support script. It is intended to add an "install" bootstrap facette to the **[[pool]]** service, but currently that exists only in a rudimentary form.
 
 files layout as used by myself now:
 
