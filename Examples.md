@@ -1,10 +1,7 @@
-[[sl service list]]    # show a list of services, installed locally (sl = "signal localhost")  
-[[s radxa group]]      # show all groups on host radxa  
-[[s :others hostname]] # ask exactly one host from group "others" for its hostname  
-[[s @others hostname]] # ask all hosts from group "others" for their hostnames  
-[[s @all x date]]      # ask all hosts from group "all" to execute the "date" program  
-[[sax date]]           # same, using shortcut "sax" for "signal @all x"  
-
-
-
- 
+[[sl service list]]       # show a list of services, installed locally (sl = "signal localhost")  
+[[s radxa group]]         # show all groups on host radxa  
+[[s :others hostname]]    # ask exactly one host from group "others" for its hostname  
+[[s @others hostname]]    # ask all hosts from group "others" for their hostnames  
+[[s @all x date]]         # ask all hosts from group "all" to execute the "date" program  
+[[sax date]]              # same, using shortcut "sax" for "signal @all x"  
+[[s :sb provider power]]  # ask one service broker for names of the hosts providing service "power"  
