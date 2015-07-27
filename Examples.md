@@ -9,5 +9,5 @@
 [[s :sb provider power]]  # ask one service broker for hosts providing power services  
 [[s :power power where]]  # ask one power broker for a list of assigned sockets  
 [[s radxa group lan to cubie]] # ask radxa to copy its lan group to cubie  
-[[sa group all dead]]     # ask every host (sa = signal all) to ping every other host  
+[[sa group others dead]]  # ask every host (sa = signal all) to ping every other host  
 
