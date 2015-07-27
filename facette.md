@@ -39,9 +39,9 @@ multiple @FACETTE lines may exist, in which case they are all considered. Theref
     ... (some more code)
     # @FACETTE name2
 
-A good convention could be to use a @FACETTE tag right above the function which implements the code for that particular facette.
+A good convention could be to use a @FACETTE **[tag](tags)** right above the function which implements the code for that particular **[[facette]]**.
 
-Dispatching to code within a service handler which deals with a request to a facette of a service is easy:  
+Dispatching to code within a service handler which deals with a request to a **[[facette]]** of a service is easy:  
 The service handler receives the name of the desired facette as the value assigned to variable $service.  
 Rather than bulding a case statement, or the equivalent using if/elif flow control, I like to dispatch by function name, as in:
 
@@ -52,7 +52,7 @@ Rather than bulding a case statement, or the equivalent using if/elif flow contr
     type -t facette_$service > /dev/null &&
     facette_$service $@
 
-This construct modularises code for facettes better than - possibly nested - conditionals do. I find it easier to maintain, specifically, to extend.
+This construct modularises code for **[facette](facette)** better than - possibly nested - conditionals do. I find it easier to maintain, specifically, to extend.
 
 It is thought of combining all "system" services into one single service handler, every system service a facette of that server handler. Those services may also be integrated with "the actual server", which is the script, invoked by xinetd. It is currently named "dispatch" but could get renamed to "serafena" any time. Letting that file deal with incoming requests and reply to them at the same time should, in addition to simplifying bootstrapping serafena on new hosts, also speed up execution a bit.
 
