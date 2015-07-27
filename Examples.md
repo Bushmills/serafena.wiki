@@ -1,1 +1,4 @@
-[[sl service list]]    # Show a list of services, installed locally (sl = "signal localhost")  
+[[sl service list]]    # show a list of services, installed locally (sl = "signal localhost")  
+[[s radxa group]]      # show all groups on host radxa  
+
+ 
