@@ -1,10 +1,4 @@
-Show a list of service, install locally (sl = "signal localhost")
-
-> [[sl service list]]
-____
-
-
-
+[[sl service list]]    # Show a list of service, install locally (sl = "signal localhost")  
 
 
 ask all participating hosts to update their services from [[pool]] to the current/most recent version:
