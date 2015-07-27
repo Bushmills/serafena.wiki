@@ -7,4 +7,4 @@ Examples of brokers:
 * information brokers:
  * directory (thought of, not implemented)
 
-function and purpose of service brokers partly overlap with groups, as both can be used to send request to hosts only known by their role, not by the name.
+function and purpose of service brokers partly overlap with groups, as both can be used to send request to hosts only known by their role, not by the name. In fact, some brokers publicise themselves by asking to be added to specific groups.
