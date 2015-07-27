@@ -33,7 +33,7 @@
 * [[role]]s describe hosts' specialised capabilities they can offer without requiring to be addressed by hostname. Examples are servicebrokers, pools, powerbrokers.
 
 ### S
-* [[services]] are offered by participating hosts, and invoked by sending a **service request**
+* [services](List of Services) are offered by participating hosts, and invoked by sending a **service request**
 
 ### T
 * [[tags]], embeddeded in service handlers, control some of their operational or information provisioning aspects
