@@ -4,4 +4,4 @@
 [[s @others hostname]]    # ask all hosts from group "others" for their hostnames  
 [[s @all x date]]         # ask all hosts from group "all" to execute the "date" program  
 [[sax date]]              # same, using shortcut "sax" for "signal @all x"  
-[[s :sb provider power]]  # ask one service broker for names of the hosts providing service "power"  
+[[s :sb provider power]]  # ask one service broker for hosts providing power services  
