@@ -10,6 +10,7 @@ Currently, all parts - except the few dependencies - are scripted. It is intende
 * [[List of Services]]
 * [[Dependencies]]
 * [[Installation]]
+* [[Examples]]
 
 Current development environment: 4 of the 6 participating devices on display: [Odroid U3](http://www.hardkernel.com/main/products/prdt_info.php?g_code=G138745696275), [Radxa Rock Pro](http://store.radxa.com/products/radxa-rock-pro), [Cubieboard 1](http://docs.cubieboard.org/products/start) and [Banana Pi](http://www.bananapi.org/p/product.html):  
 ![4 of the 6 participating devices on display](http://scarydevilmonastery.net/computer-annotated.jpg)
