@@ -26,7 +26,7 @@ An extra line is added for each facette, giving the facette name (using a specif
 During installation of that service handler to a host, those lines are extracted.  
 Actual representation of facettes in the service handler directory is as symbolic links from facettes to the actual service handler. These symlinks are created during installation, and removed when service gets uninstalled.
 
-That mentioned "specific syntactic rule" is now a @FACETTE *[tag](tags)*:
+That mentioned "specific syntactic rule" is now a @FACETTE **[tag](tags)**:
 
     # @FACETTE name1 name2 name3
 
