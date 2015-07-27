@@ -1,4 +1,5 @@
-Show a list of service, install locally (sl = "signal localhost")  
+Show a list of service, install locally (sl = "signal localhost")
+
 > [[sl service list]]
 ----
 
