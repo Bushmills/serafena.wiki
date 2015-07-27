@@ -10,4 +10,5 @@
 [[s :power power where]]  # ask one power broker for a list of assigned sockets  
 [[s radxa group lan to cubie]] # ask radxa to copy its lan group to cubie  
 [[sa group others dead]]  # ask every host (sa = signal all) to ping every other host  
+[[sa update]]             # ask every host to update its installed services from pool  
 
