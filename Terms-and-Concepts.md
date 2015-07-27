@@ -10,7 +10,7 @@
 * [[events]] are signalled to members of group "event". Those will receive requests resulting from something happening somewhere.
 
 ### F
-* [[facette]]s* of services are provided by a service file in addition to its "main" service it is named after.
+* [[facette]]s of services are provided by a service file in addition to its "main" service it is named after.
 
 ### G
 * [[groups]] aggregate hosts into named entities and can be used _in lieu_ of singular hosts for sending service requests to.  
