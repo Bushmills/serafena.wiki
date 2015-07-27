@@ -2,6 +2,8 @@
 [[s radxa group]]      # show all groups on host radxa  
 [[s :others hostname]] # ask exactly one host from group "others" for its hostname  
 [[s @others hostname]] # ask all hosts from group "others" for their hostnames  
+[[s @all x date]]      # ask all hosts from group "all" to execute the "date" program  
+
 
 
  
