@@ -11,4 +11,7 @@
 [[s radxa group lan to cubie]] # ask radxa to copy its lan group to cubie  
 [[sa group others dead]]  # ask every host (sa = signal all) to ping every other host  
 [[sa update]]             # ask every host to update its installed services from pool  
+[[s :power power on name skand]]  # ask a power broker to tell host which has socket named "skand" to tun it on  
+
+
 
