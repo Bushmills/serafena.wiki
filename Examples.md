@@ -12,3 +12,4 @@
 [[s radxa group lan to cubie]] # ask radxa to copy its lan group to cubie  
 [[sa group others dead]]  # ask every host (sa = signal all) to ping every other host  
 [[sa update]]             # ask every host to update its installed services from pool  
+[[s radxa install test]]  # ask host radxa to fetch and install service test from a pool  
