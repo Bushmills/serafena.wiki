@@ -22,7 +22,8 @@
     graph_args --base 1000 -l 0
     graph_scale no
     EOF
-    awk '$2 == "load" { print $1 ".label", $1 }' $state
+    awk '$2 == "load" { print $1 ".label", $1
+                        print $1 ".draw AREASTACK" }' $state
     }
     
     
