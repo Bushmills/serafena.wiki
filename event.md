@@ -1,8 +1,8 @@
 As generalisation of the former **[[socket]]** service, **event** replaces it.  
 
-> signal @event event socket _mac_ _socket_ _name_ _state_  
-> signal @event event message <text> 
-> signal @event event mail from <sender> to <recipient>: <Subject>  
+> signal @event **event** **socket** _mac_ _socket_ _name_ _state_  
+> signal @event **event** **message** <text> 
+> signal @event **event** **mail** from <sender> to <recipient>: <Subject>  
 
 or, general form:
 
