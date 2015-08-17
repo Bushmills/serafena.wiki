@@ -2,7 +2,7 @@ As generalisation of the former **[[socket]]** service, **event** replaces it.
 
 > signal @event **event** **socket** _mac_ _socket_ _name_ _state_  
 > signal @event **event** **message** _text_  
-> signal @event **event** **mail** from sender to recipient: Subject  
+> signal @event **event** **mail** __from sender to recipient: Subject__  
 
 or, general form:
 
