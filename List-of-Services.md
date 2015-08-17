@@ -26,7 +26,8 @@ It also provides, as [[facette]]s, these services:
 * [[x]]         pass command line to host or @group for execution
 * [[file]]     a set of mostly file system related commands, provided as facettes of file service  
 * [[power]]    power broker (gembird/energenie programmable power strips management)
-* [[socket]]   requested by service **[[power]]**, in response to a switch command, as information that a power socket may have changed state.
+* [[socket]]   obsoleted, and completely replaced against ...  
+* [[event]]    hosts may become members of the event group, to which event notifications are sent.
 
 ## experimental services
 * [[periodic]]  manage execution schedules (current state is evaluation only)
