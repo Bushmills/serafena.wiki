@@ -6,7 +6,7 @@ As generalisation of the former **[[socket]]** service, **event** replaces it.
 
 or, general form:
 
-> signal host/group event _type_ _args_
+> signal host/group **event** _type_ _args_
 
 By responding to a request of the event service, hosts can be informed about events taking place.
 Those are sent to members of group @event - a host which is not member of group @event will not receive event notifications.
