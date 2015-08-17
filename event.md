@@ -17,4 +17,6 @@ message type is currently used to plot text to the screen background, so it beco
 
 ![desktop screenshot](http://scarydevilmonastery.net/desktop.png)
 
+[full size picture](http://scarydevilmonastery.net/desktop.png)
+
 at the bottom right can the results of the other event type responded to be seen: socket update notifications result in changing the displayed icon, reflecting socket state. When a power broker receives a request to change state of a socket - no matter where that request came from - it informs members of the @event group. This update doesn't quite work yet on Android devices (though those are already responding to service requests at this point).
