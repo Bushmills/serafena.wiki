@@ -15,7 +15,10 @@ again connected to different devices, by desktop icons, and by Android mobile de
 Obviously the involved devices needed to do some talking to each other. It was obvious too that several devices would be involved in a single power controlling event.  
 Hardcoding the knowledge what devices to talk to felt wrong, especially as the environment could be called "volatile" - I wanted to be able to pull things apart, reassemble them in a different way, and be able to return to working order without redesigning the setup, or edit a zillion of config files on different computers.  
 That was when it became clear that I wanted to limit the amount of knowledge each individual device had about the setup, and put that knowledge into "the net".  
-I'm now able to simply plug any power strip into any available USB port, and refer to the power sockets by symbolic name, which I can use to send power events to, or read from. Configuration effort when replugging is now zero, serafena will know how and where to find the strips.
+I'm now able to simply plug any power strip into any available USB port, and refer to the power sockets by symbolic name, which I can use to send power events to, or read from. Configuration effort when replugging is now zero, serafena will know how and where to find the strips.  
+With an automation tool like Tasker or Automagic (preferred), Android devices can control their battery charge level: While connected, they can turn on and off their chargers, keeping the battery charge level to a healthy 60..70%, until prior to scheduled depart, when the battery is topped up.
+
+
 ____
 backup
 ____
