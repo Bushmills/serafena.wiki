@@ -7,7 +7,8 @@ some services require additional but common tools:
 * [[touch]]  service group manages its database as subdirectories with empty files as members 
 * [[grep]] not used much. service help searches for @HELP and @TODO tags.
 * [[sed]]
-* [[awk]]   (actually, only the **[[status]]** service uses [[awk]] now
+* [[awk]] (actually, only the **[[status]]** and **[[power]]** services uses [[awk]] now)
+* [[fmt]] used for removal of line breaks
 * [[stat]] mostly used by services service and update, for file time stamp reading
 * [[fping]] enable service group, subcommand dead, to check whether hosts are alive (dead) 
 
