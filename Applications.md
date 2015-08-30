@@ -10,3 +10,4 @@ and my NAS (not) triggering backups on the computers connected to the LAN. More 
 [[Multi-host munin graphs]]  
 [[remote execution and parallel administration]]  
 [[biff alike]]
+[[Geofence response]]
