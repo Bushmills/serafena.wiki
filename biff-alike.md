@@ -1,0 +1,1 @@
+By now, serafena is used as the event signalling framework for a biff-and-more sort of [wallpaper plotting facility](http://scarydevilmonastery.net/desktop.png). serafena is also used for updating the button icons at bottom right in response to switch events on the power strips, as described above.
