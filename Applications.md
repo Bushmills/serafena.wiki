@@ -9,17 +9,8 @@ and my NAS (not) triggering backups on the computers connected to the LAN.
 [[Programmable power strips]]  
 [[Backup]]  
 [[Multi-host munin graphs]]  
+[[remote execution and parallel administration]]  
 
-[Munin](http://munin-monitoring.org/), actually [hosted on github](https://github.com/munin-monitoring/munin) too, could be seen as a Network Monitoring System, only that it can monitor and graph a lot of other things than networks. Commonly, a munin server acquires data from munin nodes - those run a thin software layer, interfacing periodical server polls to calls of plugins on the node. Those produce the data, which is returned to the server, and voila, [pretty pictures](http://demo.munin-monitoring.org/).  
-Easy too. Unless somebody wants a graph, displaying data collected from many machines which are not munin nodes. One could put the knowledge how to contact and acquire data from other machines into a plugin on one machine, which is polled by server. But as one wants to keep the plugins simple, this is not really the place to code networked data exchange basics into.  But here I had now the right framework, able to do just that. Therefore, multi-host munin plugins was the next application - given that the whole LAN-wide data acquisition was now just a single line consisting of a simple command, the resulting plugins became rather simple too. They currently show these [graphs](http://demo.munin-monitoring.org/vpn/multihost.vpn), data acquired through the [stand alone version of plugins + munin node](https://github.com/Bushmills/-multi-host-munin-plugins/blob/master/standalone/munin-node). This script is executed by my WLAN router, which is queried by the munin server from remote through a VPN tunnel. The router, in turn, queries LAN hosts.
-
-There are also versions of these [plugins for regular munin-node](https://github.com/Bushmills/-multi-host-munin-plugins/tree/master/munin-node).
-
-Please ignore the way numbers and text are formatting in the legend and table of values in the graphs. Those aren't quite right - this munin version is from trunk, and actively being worked on.  
-
-____
-remote execution and parallel administration
-____
 Next step was thinking of replacing a parallel remote command execution facility, named ansible, which I was evaluating, as a precursor of getting into puppet management of network server configuration. Some aspects of ansible didn't please me, especially the cumbersomeness, or even impossibility, to get command line variable expansion right. From "thinking" to "adding a remote execution service" it was only a small step, and it got expansion right this time! The result I found much more useful than the package I had installed for the same purpose before.  
 This was when the service management layer, already present in a rudimentary form then, was also refined,and is pretty much the state of this whole concoction at time of writing on 2015Jun28. Partly implemented, just enough to toy with for evaluation purpose, are management for viewing/adding/removing periodic service requests - timed triggers.  
 Now serafena has become the first tool I turn to when I need something to be done which involves other hosts. Many small things which I postponed are now handled nicely. For example, the versions of openvpn for ARM tend to stop talking through the tunnel once every so often. Reloading openvpn is the workaround. Detection of malfunction is done through keep-alive ping - but what, if the cause of failing communication is a different one? A voting system, querying other hosts, gives a pretty reliable answer. The action to take is based on that answer now.
