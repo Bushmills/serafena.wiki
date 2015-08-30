@@ -5,6 +5,9 @@ I honestly have no idea what *you* can use this for. Maybe it helps to tell what
    There were initially 2 things I needed a solution for: my programmable power strips, 
 and my NAS (not) triggering backups on the computers connected to the LAN.  
 
+
+Applications:programmable_power_strip
+
 ____
 programmable power strips
 ____
