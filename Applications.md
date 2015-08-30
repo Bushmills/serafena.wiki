@@ -6,7 +6,7 @@ I honestly have no idea what *you* can use this for. Maybe it helps to tell what
 and my NAS (not) triggering backups on the computers connected to the LAN.  
 
 
-[[Applications:programmable_power_strip]]
+[[Programmable power strips]]
 
 ____
 programmable power strips
