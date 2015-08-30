@@ -1,6 +1,4 @@
-By now, serafena is used as the event signalling framework for a biff-and-more sort of wallpaper plotting facility, causing desktop background to look like: [[http://scarydevilmonastery.net/desktop.png]]
-
-![wallpaper plotting facility](http://scarydevilmonastery.net/desktop.png)
+By now, serafena is used as the event signalling framework for a biff-and-more sort of wallpaper plotting facility, causing desktop background to look like: [[http://scarydevilmonastery.net/desktop.png]](http://scarydevilmonastery.net/desktop.png)
 
 [full size](http://scarydevilmonastery.net/desktop.png)
 
