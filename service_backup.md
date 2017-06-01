@@ -1,0 +1,4 @@
+service backup is used in two stages:
+As service on each serafena device, this merely replicates to an always present rsyncd. Periodically will this machine boot a NAS, by wake on lan, then signal to NAS to replicate from rsyncd  and create hardlinks of all replicated files into time stamp directories. These directories are "staged": Of daily backups, one is kept for weeklies, and of those, again one makes it into monthlies, and yearlies. Other - older - directories are deleted.
+Frequent (quick) replication protects against device failure, less frequent directory staging (slower) against data corruption and accidental deletion. In addition, redundancy is increased, as replication device and staging device are separate.
+On both client machines and replication machine runs the same service. On NAS, a different, though identically named, service is installed.
