@@ -24,6 +24,7 @@ It also provides, as [[facette]]s, these services:
 ## user services
 * [[status]]    some host or @group operational parameters (process count, load, installed packages count...) 
 * [[x]]         pass command line to host or @group for execution
+* [[backup]]   made backup a serafena service now, rather than launching from execute requestby "x" service.
 * [[file]]     a set of mostly file system related commands, provided as facettes of file service  
 * [[power]]    power broker (gembird/energenie programmable power strips management)
 * [[socket]]   obsoleted, and completely replaced against ...  
