@@ -30,6 +30,13 @@ It also provides, as [[facette]]s, these services:
 * [[socket]]   obsoleted, and completely replaced against ...  
 * [[event]]    hosts may become members of the event group, to which event notifications are sent.
 
+## recently added, not yet described
+* [[query]]  information retrieval
+* [[log]]
+* [[pin]]  GPIO pins
+* [[led]]  LED management through /sys/class/leds
+* [[date]]
+
 ## experimental services
 * [[periodic]]  manage execution schedules (current state is evaluation only)
 
