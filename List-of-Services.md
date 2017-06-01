@@ -37,5 +37,7 @@ It also provides, as [[facette]]s, these services:
 * [[hostname]]  simple diagnostic service handler
 * [[test]]      very volatile service handler, for writing ad-hoc tests
 
+several more services have been added in the meantime, without being described here. Some of the described services may have received extensions also not described here. The [[help]] service is able to show the capabilities of current services.
+
 ## planned or thought of
 * [[package]]  interface to the package manager, providing essential commands like list, install, remove, update ... . Meant to hide differences between different package manager and provide an access method common for all hosts.  What it needs is some service name wildcarding, to allow **[[pool]]** to choose the most appropriate flavour of service at install time.
